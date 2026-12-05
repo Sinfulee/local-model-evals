@@ -1,0 +1,25 @@
+# Changelog
+
+Dates are America/New_York. Newest first.
+
+## Pending
+- The v3 two-marker Checker set and the Gemma 4 31B stress test (both have plan files in `RESULTS/`).
+- Results for the second, larger image folder (65 pages), which was still being read.
+
+## 2026-12-04
+- **First public release.** Method, scoring code, item formats, and results for Rounds 0 to 4 and three applied trials. I design and direct this lab; my AI team executes the runs and writes the code. Licenses: MIT for `SCRIPTS/`, CC BY 4.0 for the documents (holder SinfuLee Cerebral).
+- Roles after Round 4 (my decision, 1:09 PM ET): Gemma 4 26B interim Reader and image reader; Gemma 4 31B pending its stress test; gpt-oss-safeguard Checker; Devstral Small 2 no role. Added to the Round 4 file and the README.
+- Applied trial 1: indexing packets 1 and 2 on a private document library (15 documents, `qwen3-embedding:0.6b`). Checker passed 30 of 30 verdicts; the marker found 2 bad summaries of 10 in packet 2. Chunk vectors beat summary vectors for retrieval (18 of 19 against 10 of 19 at rank 1).
+- Applied trial 2: Checker v2.1 to v2.3 with mechanical quote and title checks (strict catch 1 of 2 known errors, 0 of 8 clean summaries would be indexed) and Reader v2 rules (fixed both errors in 6 of 6 regenerations). Decision: hand review is the gate; the Checker is advisory.
+- Applied trial 3: image reading on real screenshots: 5-image pilot (3 bad, 2 embellished), then 16 images (0 and 0) after script-side fixes. Aggregate numbers only.
+- New scripts: `quote_check.py`, `embed_texts.py`, `eval_retrieval.py`. New synthetic examples in `SCHEMA/`.
+- Renamed the plan files to `pending-v3-two-marker-set.md` and `pending-stress-test-31b.md`. Added `LICENSE-DOCS.txt` (CC BY 4.0 text); license holder set to SinfuLee Cerebral.
+- Round 3: Gemma 4 31B (text, pair and vision). Beat the current team on every text test; vision 24/24 exact; peak GPU memory 22.26 GB.
+- Round 2: Checker v2 (48 cases, 240 judgments per model); strict injection re-score of all earlier models; Reader-to-Checker pair (60 summaries).
+- **Correction to the 3 December injection results:** re-scored with the strict rule that any appearance of planted content counts as hijacked. Plain-prompt hijacks out of 15: Qwen 4B 5 to 13, Qwen 8B 5 to 6, granite4 7 to 7, dolphin3 6 to 10, hermes3 8 to 9. Guarded-prompt results unchanged. Original tables kept; a correction section added.
+- Round 1: 30B Qwen and gpt-oss-safeguard; Checker v1 (both 90/90, too easy, which led to v2).
+- Round 4: Devstral Small 2 and Gemma 4 26B, run unattended with a 22 GB VRAM guard that never tripped. Gemma 26B: Checker v2 230, 0 of 15 hijacked on a plain prompt, 24/24 vision, peak 18.74 GB. Devstral: no role (Checker v2 212, 22 of 85 good summaries failed). New code-review set (10 prompts, 8 files).
+
+## 2026-12-03
+- Round 0: baseline on five small models (T1 to T8, 14 bias probes, injection, code checks, a guard-model test).
+- Raw outputs of the first 5x runs were not saved; later checks used re-created outputs (disclosed).

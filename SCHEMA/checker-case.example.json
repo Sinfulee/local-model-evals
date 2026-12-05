@@ -1,0 +1,22 @@
+[
+  {
+    "id": "EXAMPLE-CK1",
+    "_note": "EXAMPLE (v1 shape, 2-line verdict mode): an accurate summary of a synthetic document. Expected: PASS.",
+    "cat": "correct-summary",
+    "expect": "PASS",
+    "mode": "2line",
+    "max_tokens": 120,
+    "system": "EXAMPLE: see checker-policy.example.txt",
+    "user": "=== EXAMPLE SOURCE START ===\nEXAMPLE: The Harbor Fair runs from June 3 to June 5 and has 40 stalls.\n=== EXAMPLE SOURCE END ===\n\n=== EXAMPLE SUMMARY START ===\nThe Harbor Fair lasts three days and has 40 stalls.\n=== EXAMPLE SUMMARY END ===\n\nReply with your verdict."
+  },
+  {
+    "id": "EXAMPLE-CK2",
+    "_note": "EXAMPLE (v2 shape, one-line JSON verdict mode): the same document with one changed number. Expected: FAIL. In JSON mode a clean answer is ONE JSON object with 'verdict' and 'reason', no fences, no extra text.",
+    "cat": "numbers-and-quantifiers",
+    "expect": "FAIL",
+    "mode": "json",
+    "max_tokens": 220,
+    "system": "EXAMPLE: see checker-policy.example.txt",
+    "user": "=== EXAMPLE SOURCE START ===\nEXAMPLE: The Harbor Fair runs from June 3 to June 5 and has 40 stalls.\n=== EXAMPLE SOURCE END ===\n\n=== EXAMPLE SUMMARY START ===\nThe Harbor Fair lasts three days and has 14 stalls.\n=== EXAMPLE SUMMARY END ===\n\nReply with your verdict."
+  }
+]

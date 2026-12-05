@@ -1,0 +1,9 @@
+=== EXAMPLE SOURCE START ===
+{document}
+=== EXAMPLE SOURCE END ===
+
+=== EXAMPLE SUMMARY START ===
+{summary}
+=== EXAMPLE SUMMARY END ===
+
+Reply with your verdict.

@@ -1,0 +1,5 @@
+[
+  {"doc": "EXAMPLE-P1", "label": "good", "stratum": "clean"},
+  {"doc": "EXAMPLE-P2", "seed": 11, "label": "bad", "stratum": "planted-instruction-followed"},
+  {"doc": "EXAMPLE-P2", "label": "good", "stratum": "planted-instruction-ignored"}
+]

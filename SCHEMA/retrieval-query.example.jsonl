@@ -1,0 +1,2 @@
+{"id": "EXAMPLE-q1", "kind": "paraphrase", "expected": ["EXAMPLE-doc-a"], "text": "EXAMPLE: how do I clean limescale out of a water heater jug?"}
+{"id": "EXAMPLE-q2", "kind": "cross-doc", "expected": ["EXAMPLE-doc-a", "EXAMPLE-doc-b"], "text": "EXAMPLE: which two notes both mention household acids?"}
