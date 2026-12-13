@@ -13,5 +13,6 @@ logs, the file says "not recorded".
 | A1 | 4 Dec 2026 | [applied-1-document-indexing-2026-12-04.md](applied-1-document-indexing-2026-12-04.md) | Applied: Reader, Checker and embedder on a private document library; chunk vs summary retrieval |
 | A2 | 4 Dec 2026 | [applied-2-checker-v2-and-reader-v2-2026-12-04.md](applied-2-checker-v2-and-reader-v2-2026-12-04.md) | Applied: Checker v2.1 to v2.3 with mechanical checks; Reader v2 rules |
 | A3 | 4 Dec 2026 | [applied-3-image-reading-2026-12-04.md](applied-3-image-reading-2026-12-04.md) | Applied: real screenshots read by a vision model; aggregate numbers only |
+| v1 | 12 to 13 Dec 2026 | [v1-baseline-ablation-2026-12-13.md](v1-baseline-ablation-2026-12-13.md) | Baseline ablation: Solo Raw, Full Hybrid and Lean Validated claim extraction on a private 50-document sample; CPU specialists versus deterministic validation |
 | v3 | pending | [pending-v3-two-marker-set.md](pending-v3-two-marker-set.md) | Harder Checker set with two markers (**not built**) |
 | stress | pending | [pending-stress-test-31b.md](pending-stress-test-31b.md) | Gemma 4 31B under load, with a person present (**not run**) |

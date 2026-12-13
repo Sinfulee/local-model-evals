@@ -6,6 +6,9 @@ Dates are America/New_York. Newest first.
 - The v3 two-marker Checker set and the Gemma 4 31B stress test (both have plan files in `RESULTS/`).
 - Results for the second, larger image folder (65 pages), which was still being read.
 
+## 2026-12-13
+- v1 baseline ablation added: [RESULTS/v1-baseline-ablation-2026-12-13.md](RESULTS/v1-baseline-ablation-2026-12-13.md). Three arms on one local model (`qwen3:8b`, Q4_K_M) and the same 50-document sample of a private long-form transcript corpus. Lean Validated (deterministic validation and the classification pass, no CPU specialists) took 221.9 s per document against 294.6 s for Full Hybrid, had 5 parse-failed calls against 10, and kept 281 of 310 strict Solo Raw quotes against 234. Aggregate numbers only; single run per arm, and repeat-run variance is not yet measured.
+
 ## 2026-12-04
 - **First public release.** Method, scoring code, item formats, and results for Rounds 0 to 4 and three applied trials. I design and direct this lab; my AI team executes the runs and writes the code. Licenses: MIT for `SCRIPTS/`, CC BY 4.0 for the documents (holder SinfuLee Cerebral).
 - Roles after Round 4 (my decision, 1:09 PM ET): Gemma 4 26B interim Reader and image reader; Gemma 4 31B pending its stress test; gpt-oss-safeguard Checker; Devstral Small 2 no role. Added to the Round 4 file and the README.
