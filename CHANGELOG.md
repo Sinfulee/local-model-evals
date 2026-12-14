@@ -6,6 +6,18 @@ Dates are America/New_York. Newest first.
 - The v3 two-marker Checker set and the Gemma 4 31B stress test (both have plan files in `RESULTS/`).
 - Results for the second, larger image folder (65 pages), which was still being read.
 
+## 2026-12-14
+- **Corrections to the v1 baseline ablation report** ([RESULTS/v1-baseline-ablation-2026-12-13.md](RESULTS/v1-baseline-ablation-2026-12-13.md)). Every figure was re-checked against the run records; the findings are unchanged. Changes:
+  - Section 3, "Excerpts per document" for Solo Raw was "not applicable". It is now 44.38 (SD 17.40), 2,219 in total over 50 documents, matching the count in section 4.4. The row notes that the Solo Raw figure is raw model output with no validation stage.
+  - Section 3, the row "Claims rejected as commentary per document" (13.80 and 10.76) was mislabelled: those figures count every rejected claim, whatever the reason. It is now "Claims rejected, all reasons", with a separate row for the commentary subset (12.32 and 9.70 per document; 616 and 485 in total, as in section 4.5).
+  - Section 3, five Full Hybrid standard deviations were population SDs while the rest of the table used sample SDs. All are now sample SDs: kept claims 5.96 to 6.02, rejected 9.95 to 10.05, excerpts 19.37 to 19.56, classification flags 3.68 to 3.71, CPU specialist time 17.7 to 17.9 s. Means are unchanged.
+  - "Not applicable" cells now say why (for example, no validation stage). A note shows that the 81.3 s Full Hybrid gap is 34.3 s of CPU specialist time, 28.9 s of extra model time and 18.1 s not itemised.
+  - Section 4.2 now explains that "Kept by neither" overlaps the two not-kept rows (76 and 29).
+  - Section 5.1: the backfill window is now given as 7:57 to 8:05 AM ET (it was shown as 7:57 AM). Section 5.2: the decode-speed spread is 0.12 token/s, not "within 0.1".
+  - Section 5.3: the 11.5% label disagreement is 388 of 3,364 timestamped paragraphs labelled by both arms; the flips are 144 from commentary to reading or mixed and 124 the other way (the report said "about 150 each way").
+  - Section 2: the GPU is written as 24 GB everywhere (marketed as 24 GB, about 23.8 GB usable, as in the README); the report had said 24 GiB. The sample is described as 5 sets of 10, each spanning five length bands.
+  - README, METHOD.md (new section 10) and RESULTS/README.md now describe the v1 report; they did not mention it before.
+
 ## 2026-12-13
 - v1 baseline ablation added: [RESULTS/v1-baseline-ablation-2026-12-13.md](RESULTS/v1-baseline-ablation-2026-12-13.md). Three arms on one local model (`qwen3:8b`, Q4_K_M) and the same 50-document sample of a private long-form transcript corpus. Lean Validated (deterministic validation and the classification pass, no CPU specialists) took 221.9 s per document against 294.6 s for Full Hybrid, had 5 parse-failed calls against 10, and kept 281 of 310 strict Solo Raw quotes against 234. Aggregate numbers only; single run per arm, and repeat-run variance is not yet measured.
 

@@ -1,6 +1,6 @@
 # Results by round
 
-One file per round. Tables are copied from the run logs with the source's own rounding. If a number is not in the
+One file per round, applied trial or run. "v1" in the table is the baseline ablation run, not Checker set v1. Tables are copied from the run logs with the source's own rounding. If a number is not in the
 logs, the file says "not recorded".
 
 | Round | Date (ET) | File | What it tested |

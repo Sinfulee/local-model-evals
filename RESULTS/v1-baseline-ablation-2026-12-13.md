@@ -1,7 +1,7 @@
 # v1 Baseline Ablation: deterministic validation versus a CPU specialist stack for LLM-based claim extraction (12 to 13 December 2026)
 
 **Author:** SinfuLee Cerebral. I design and direct this lab; my AI team executes the runs and the analysis under my rules (see [CREDITS.md](../CREDITS.md)).
-Times are America/New_York (ET).
+Times are America/New_York (ET). Method and settings: [METHOD.md](../METHOD.md), section 10.
 **Scope:** one local model, one GPU, one private corpus, one fixed seed, 50 documents, three arms, one run of each arm. Read the [caveats](#5-methodology-and-caveats) before quoting any number.
 
 ---
@@ -12,9 +12,9 @@ Times are America/New_York (ET).
 |---|---|---|---|
 | Wall time per document, s | 213.2 | 294.6 | **221.9** |
 | Parse-failed calls, total | 6 | 10 | **5** |
-| Kept claims per document | not applicable | 8.82 | **8.96** |
-| Strict Solo Raw quotes kept (of 310) | not applicable | 234 (75%) | **281 (91%)** |
-| Genuine Full Hybrid misses recovered (of 27) | not applicable | not applicable | **22** |
+| Kept claims per document | not applicable (no validation stage) | 8.82 | **8.96** |
+| Strict Solo Raw quotes kept (of 310) | not applicable (the set is built from Solo Raw's own quotes) | 234 (75%) | **281 (91%)** |
+| Genuine Full Hybrid misses recovered (of 27) | not applicable (the 27 are defined as Full Hybrid's misses) | not applicable (the 27 are defined as Full Hybrid's misses) | **22** |
 
 ## 1. Executive summary
 
@@ -43,7 +43,7 @@ This is a single-run result. The run-to-run variance of any one arm was not meas
 |---|---|
 | CPU | Intel Core i5-14400F (10 cores / 16 threads) |
 | System RAM | 64 GB |
-| GPU used for the LLM | Intel Arc Pro B60, 24 GiB, Vulkan backend (all 37 of 37 layers offloaded to the GPU), driver 32.0.101.8976 |
+| GPU used for the LLM | Intel Arc Pro B60, 24 GB (marketed as 24 GB; about 23.8 GB usable, as in the [README](../README.md#hardware-and-software)), Vulkan backend (all 37 of 37 layers offloaded to the GPU), driver 32.0.101.8976 |
 | OS | Windows 11 Home |
 | Runtime | Ollama 0.40.19 |
 | Model | `qwen3:8b`, 8.2B parameters, Q4_K_M, digest `500a1f067a9f` |
@@ -54,13 +54,13 @@ This is a single-run result. The run-to-run variance of any one arm was not meas
 | Python | 3.12 |
 | Script fingerprints (first 16 hex of SHA-256) | pipeline `b3484692ace195c9`, batch runner `ad6ee0729d9e7386`, corpus loader `c7b083ad532ee443`, orchestrator `53ef73a82e04e1cc`, Arm 3 runner `d303a09abd612542` |
 
-**Corpus.** A private 211-document long-form transcript corpus (timestamped markdown, timestamped plain text and untimed text extracted from PDFs). The test set is a **50-document stratified sample: 5 length-stratified sets of 10 documents, fixed seed 20261212**. The documents, titles, speakers and excerpts are not published.
+**Corpus.** A private 211-document long-form transcript corpus (timestamped markdown, timestamped plain text and untimed text extracted from PDFs). The test set is a **50-document stratified sample: 5 sets of 10 documents, each set spanning five length bands (2 documents per band), fixed seed 20261212**. The documents, titles, speakers and excerpts are not published.
 
 **Design.** Solo Raw and Full Hybrid ran paired on every document, with arm order randomized and balanced within each set. Lean Validated ran afterwards on the same 50 documents in the same order, under the same cold-start rule.
 
 ## 3. Arm comparison (50 documents, same model, same seed)
 
-Means per document, with standard deviation in parentheses where recorded.
+Means per document, with the sample standard deviation (n − 1) in parentheses where recorded. "Not applicable" means the arm has no such stage or the measure is defined against another arm; the reason is given in the cell.
 
 | Metric | Solo Raw | Full Hybrid | Lean Validated (Arm 3) |
 |---|---|---|---|
@@ -68,21 +68,23 @@ Means per document, with standard deviation in parentheses where recorded.
 | Decode speed, tokens/s | 57.90 (1.15) | 57.70 (1.21) | 57.82 (0.88) |
 | Generated (eval) tokens per document | 11,582 (4,747) | 13,160 (5,889) | 12,033 (5,106) |
 | LLM calls, total over 50 documents | 774 | 826 | 817 |
-| CPU specialist time per document, s | none | 34.3 (17.7) | none |
-| Raw claims proposed per document | 18.70 (12.76) | not applicable | not applicable |
-| **Kept claims per document** | not applicable (no validation) | 8.82 (5.96) | **8.96 (6.28)** |
+| CPU specialist time per document, s | none | 34.3 (17.9) | none |
+| Raw claims proposed per document | 18.70 (12.76) | not applicable (not recorded as a separate count; see the candidate pool in 4.4) | not applicable (not recorded as a separate count; see the candidate pool in 4.4) |
+| **Kept claims per document** | not applicable (no validation stage) | 8.82 (6.02) | **8.96 (6.28)** |
 | Kept claims, total | not applicable | 441 | 448 |
-| Claims rejected as commentary per document | not applicable | 13.80 (9.95) | 10.76 (9.29) |
-| Classification (primacy) flags per document | not applicable (no pass) | 2.82 (3.68) | 2.82 (3.71) |
-| Excerpts per document | not applicable | 47.18 (19.37) | 45.16 (17.95) |
-| Transcription-fix candidates per document: auto-accepted / needs review / blocked | not applicable | 3.92 / 8.24 / 17.76 | 3.86 / 8.06 / 16.52 |
+| Claims rejected, all reasons, per document | not applicable (no validation stage) | 13.80 (10.05) | 10.76 (9.29) |
+| of which rejected as commentary, per document | not applicable (no validation stage) | 12.32 (616 in total) | 9.70 (485 in total) |
+| Classification (primacy) flags per document | not applicable (no classification pass) | 2.82 (3.71) | 2.82 (3.71) |
+| Excerpts per document | 44.38 (17.40); 2,219 in total, raw model output with no validation stage | 47.18 (19.56); 2,359 in total | 45.16 (17.95); 2,258 in total |
+| Transcription-fix candidates per document: auto-accepted / needs review / blocked | not applicable (no transcription-fix stage) | 3.92 / 8.24 / 17.76 | 3.86 / 8.06 / 16.52 |
 | **Parse-failed calls, total** | 6 | 10 | **5** |
 | Input segments lost | 0 | 0 | 0 |
 | Document errors in the final data | 0 | 0 (after backfill, see 5.1) | 0 |
 
 Notes:
 
-- Full Hybrid minus Solo Raw: 81.3 s per document on average (paired SD 58.2 s), where CPU specialist time averages 34.3 s per document and model time averages 28.9 s more (extra calls and tokens). Lean Validated minus Solo Raw: 8.7 s.
+- Excerpt counts are not like-for-like in kind: the Solo Raw figure is the raw count of excerpts the model proposed. In the other two arms the excerpts are counted after the validation stage, which flags excerpts that are not verbatim (5 and 13) rather than dropping them. The "rejected" rows count every claim the validation rules removed, not only commentary; the commentary subset is shown on its own row and matches the totals in 4.5.
+- Full Hybrid minus Solo Raw: 81.3 s per document on average (paired SD 58.2 s), where CPU specialist time averages 34.3 s per document and model time averages 28.9 s more (extra calls and tokens). The remaining 18.1 s is not itemised in the run records. Lean Validated minus Solo Raw: 8.7 s.
 - Wall time rises with document length in every arm. Mean wall time by length quintile (10 documents each), Solo Raw against Full Hybrid: 118 against 146 s, 184 against 297 s, 236 against 307 s, 248 against 331 s, 280 against 393 s.
 - Order effect (Solo Raw and Full Hybrid only): the arm that ran first was slower for Full Hybrid (306 s first, 283 s second) and faster for Solo Raw (205 s first, 221 s second). The two effects point in opposite directions, so there is no consistent order bias, but differences under about 25 s per document are inside the noise of this design.
 
@@ -112,6 +114,8 @@ All matching between arms used text normalisation plus containment, 5-gram overl
 | Not kept, never proposed by the arm | 68 | 21 |
 | Not kept, proposed then rejected | 8 | 8 |
 
+"Kept by neither" overlaps the two not-kept rows: Full Hybrid did not keep 76 (68 never proposed + 8 rejected) and Lean Validated did not keep 29 (21 + 8). The 19 quotes in the "neither" row are inside both of those groups.
+
 ### 4.3 The 27 genuine quotes that Full Hybrid missed
 
 After removing candidates that fail the rules (52), over-tagged duplicates (41) and similar, 27 of Solo Raw's unmatched claims were genuine recall losses of Full Hybrid.
@@ -131,7 +135,7 @@ After removing candidates that fail the rules (52), over-tagged duplicates (41) 
 | Candidate claim pool (kept plus rejected) | 1,131 | 986 |
 | Solo Raw claims found in this arm's proposals (of 935) | 683 | 853 |
 
-Kept claims overlap only partly: of 441 and 448 kept claims, 250 pair one-to-one. Lean Validated kept more claims on 18 documents, Full Hybrid on 22, and they tied on 10. Part of this churn is labelling and sampling variance (see 5.3).
+Kept claims overlap only partly: of 441 and 448 kept claims, 250 pair one-to-one (198 Lean Validated and 191 Full Hybrid claims stay unpaired). Lean Validated kept more claims on 18 documents, Full Hybrid on 22, and they tied on 10. Part of this churn is labelling and sampling variance (see 5.3).
 
 ### 4.5 Quality and leakage checks (kept output)
 
@@ -150,13 +154,13 @@ Lean Validated is slightly worse on near-verbatim claims and on flagged excerpts
 ## 5. Methodology and caveats
 
 ### 5.1 Backfilled Full Hybrid rows
-Five Full Hybrid documents failed in the paired run before any model call, because their identifiers contain a colon and were used as Windows folder names (`WinError 267`). The runner was fixed to make names filesystem-safe, and those five documents were re-run for Full Hybrid only, cold, in isolation, after the main run finished (7:57 AM ET on 13 December). The rows are flagged `backfilled=true`; the original error rows and the pre-backfill files are retained. Their timing therefore comes from a run with no Solo Raw neighbour on the GPU. The Full Hybrid time and token means above include these five rows. Without these rows the comparison would not be 50 against 50.
+Five Full Hybrid documents failed in the paired run before any model call, because their identifiers contain a colon and were used as Windows folder names (`WinError 267`). The runner was fixed to make names filesystem-safe, and those five documents were re-run for Full Hybrid only, cold, in isolation, after the main run finished (about 6:54 AM ET; the five backfill runs took 7:57 to 8:05 AM ET on 13 December). The rows are flagged `backfilled=true`; the original error rows and the pre-backfill files are retained. Their timing therefore comes from a run with no Solo Raw neighbour on the GPU. The Full Hybrid time and token means above include these five rows. Without these rows the comparison would not be 50 against 50.
 
 ### 5.2 Arm 3 was not part of the randomised pairing
-Lean Validated ran as a separate batch (8:06 AM to 11:12 AM ET on 13 December) after the paired run, on the same documents, order and options. Its wall times were not interleaved with the other arms, so clock, thermal and background-load differences are not controlled. The Arm 3 decode speed matches the other arms to within 0.1 token/s, which argues against a large hardware effect.
+Lean Validated ran as a separate batch (8:06 AM to 11:12 AM ET on 13 December) after the paired run, on the same documents, order and options. Its wall times were not interleaved with the other arms, so clock, thermal and background-load differences are not controlled. The Arm 3 decode speed (57.82 token/s) matches the other arms to within 0.12 token/s (57.90 for Solo Raw, 57.70 for Full Hybrid), which argues against a large hardware effect.
 
 ### 5.3 Variance and label disagreement
-- Paragraph-role labels (reading, commentary, mixed, filler) disagree on **11.5%** of 3,364 paragraphs between Full Hybrid and Lean Validated; about 150 paragraphs flip each way between commentary and reading or mixed. Much of the 190-claim churn each way is labelling and sampling variance.
+- Paragraph-role labels (reading, commentary, mixed, filler) disagree on **11.5%** (388) of the 3,364 timestamped paragraphs that both arms labelled; 144 flip from commentary (Full Hybrid) to reading or mixed (Lean Validated) and 124 flip the other way. Much of the roughly 190-claim churn on each side is labelling and sampling variance.
 - Same model, seed, documents and options do not make the arms deterministic-identical, and **no arm was run twice**. A repeat-run variance floor is **not measured**. The recall gain is more likely systematic than variance, because Lean Validated's proposals overlap Solo Raw's far more (853 against 683 of 935), and because Solo Raw and Lean Validated read the same raw text (Full Hybrid restored punctuation on 4 documents and added entity hints). This is an argument, not a measurement.
 
 ### 5.4 What the recall numbers do and do not show

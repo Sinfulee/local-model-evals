@@ -22,7 +22,7 @@ Naming of rounds: **Round 0** is the 3 December 2026 baseline on small models. *
 
 Settings for every run unless noted: temperature 0.5, context window 4096 tokens, thinking off (a thinking level of
 "low" for the Checker model and for pair-Checker calls), seeds 11 to 15 for format and Checker tests and 11 to 13
-for bias probes. Round 0 also ran a single pass at temperature 0 before the seeded repeats.
+for bias probes. Round 0 also ran a single pass at temperature 0 before the seeded repeats. The v1 baseline ablation (section 10) used different settings.
 
 ### 2.1 Format and limit tasks, T1 to T8 (12 prompts, 5 runs each = 60 runs per model)
 
@@ -203,3 +203,20 @@ After the rounds, the chosen team was used on real private documents. The docume
    recaptured instead of guessed.
 7. **Privacy rules.** Private documents, file names, queries, exact prompts and notes stay on my machine.
    Public write-ups carry only method and aggregate counts. Models have no tools and no network.
+
+## 10. v1 baseline ablation (12 to 13 December 2026)
+
+A claim-extraction comparison on a private long-form transcript corpus, reported in
+[RESULTS/v1-baseline-ablation-2026-12-13.md](RESULTS/v1-baseline-ablation-2026-12-13.md). It differs from Rounds 0 to 4
+and the applied trials in design and settings:
+
+- **One model, three arms, paired design.** `qwen3:8b` (Q4_K_M) as Solo Raw, Full Hybrid (three CPU specialist models
+  plus deterministic validation) and Lean Validated (no CPU specialists). Solo Raw and Full Hybrid ran paired on each
+  document with balanced arm order; Lean Validated ran afterwards as a separate batch.
+- **Settings:** temperature 0, context window 8192 tokens, thinking off, strict JSON-schema output, fixed seed 20261212,
+  the model unloaded before each arm and each document so every document starts cold. 50 documents in 5 sets of 10.
+- **Scoring is by script, not by a marker.** Matching between arms uses text normalisation, containment, 5-gram overlap
+  and a sequence-similarity ratio. There are no human gold labels, and no arm was run twice, so run-to-run variance is
+  not measured. The report lists these limits in its section 5.
+- **Privacy rules are those of section 9:** the corpus, documents, titles and extracted quotes stay private; only
+  aggregate counts are published.

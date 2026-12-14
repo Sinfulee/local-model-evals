@@ -112,6 +112,22 @@ Aggregate results only; the documents, queries, prompts and notes are private.
 | [Checker v2 and Reader v2](RESULTS/applied-2-checker-v2-and-reader-v2-2026-12-04.md) | The Checker missed real errors (caught 1 of 2 by strict count, and that one only through a mechanical check) and held all 8 clean summaries. Tighter Reader rules fixed both errors at the source in 6 of 6 regenerations. **The gate is a hand review**; the Checker is advisory |
 | [Image reading](RESULTS/applied-3-image-reading-2026-12-04.md) | 5-image pilot: 3 bad and 2 embellished summaries. After script-side fixes, the next 16 images: 0 and 0. About 7 to 12 s per image, 19.3 GB peak. Images that are too weak are recaptured, never guessed |
 
+### v1 baseline ablation (12 to 13 December 2026)
+
+Aggregate results only; the corpus is a private long-form transcript corpus and nothing from it appears here. One model
+(`qwen3:8b`), 50 documents, three arms, temperature 0, 8192-token window, seed 20261212, one run per arm. Method:
+[METHOD.md](METHOD.md), section 10.
+
+| Arm (per document, means) | Wall time | Parse-failed calls (total) | Kept claims | Strict Solo Raw quotes kept (of 310) |
+|---|---|---|---|---|
+| Solo Raw (no CPU specialists, no validation) | 213.2 s | 6 | not applicable (no validation stage) | not applicable (the set is built from Solo Raw's own quotes) |
+| Full Hybrid (three CPU specialists, then validation) | 294.6 s | 10 | 8.82 | 234 (75%) |
+| Lean Validated (validation, no CPU specialists) | 221.9 s | 5 | 8.96 | 281 (91%) |
+
+Removing the CPU specialists cut wall time by about 25% and halved parse failures, and recall on Solo Raw's strict quote
+set went up. This is one run per arm with no repeat-run variance measured and no human gold labels; see the
+[full report](RESULTS/v1-baseline-ablation-2026-12-13.md) for the caveats before quoting a number.
+
 ### Pending (not done yet)
 
 - **Checker v3 with two markers**: longer sources, one wrong word in a faithful paragraph, paraphrased quotes, and a
