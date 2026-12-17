@@ -6,6 +6,9 @@ Dates are America/New_York. Newest first.
 - The v3 two-marker Checker set and the Gemma 4 31B stress test (both have plan files in `RESULTS/`).
 - Results for the second, larger image folder (65 pages), which was still being read.
 
+## 2026-12-16
+- Evoke CPU retrieval, four-model queue and runtime comparison added: [RESULTS/evoke-retrieval-model-queue-runtime-2026-12-14.md](RESULTS/evoke-retrieval-model-queue-runtime-2026-12-14.md). On a private long-form transcript corpus (9,955 passages, 402 queries), Evoke full scored nDCG@10 0.833 and Evoke full without the semantic budget 0.843, against 0.794 for open-vocabulary BM25 and 0.653 for nomic-embed-text on the CPU; Evoke encoded 15.31 passages/s against 4.02 for nomic. Four local models on B9 scored 2 to 22 of 180, with no full normal form correct. On B8 no attempt was scored as a fabrication. Ollama 0.40.22 gave the same B9 correctness as 0.40.19 on all 180 items for `qwen3:8b` and II-Search-4B, and loaded Apprentice 19B-A3B, which 0.40.19 could not load. Aggregate numbers only; known issues and errata are listed in the report.
+
 ## 2026-12-14
 - **Corrections to the v1 baseline ablation report** ([RESULTS/v1-baseline-ablation-2026-12-13.md](RESULTS/v1-baseline-ablation-2026-12-13.md)). Every figure was re-checked against the run records; the findings are unchanged. Changes:
   - Section 3, "Excerpts per document" for Solo Raw was "not applicable". It is now 44.38 (SD 17.40), 2,219 in total over 50 documents, matching the count in section 4.4. The row notes that the Solo Raw figure is raw model output with no validation stage.
