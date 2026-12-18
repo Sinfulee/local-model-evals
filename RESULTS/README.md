@@ -15,5 +15,6 @@ logs, the file says "not recorded".
 | A3 | 4 Dec 2026 | [applied-3-image-reading-2026-12-04.md](applied-3-image-reading-2026-12-04.md) | Applied: real screenshots read by a vision model; aggregate numbers only |
 | v1 | 12 to 13 Dec 2026 | [v1-baseline-ablation-2026-12-13.md](v1-baseline-ablation-2026-12-13.md) | Baseline ablation: Solo Raw, Full Hybrid and Lean Validated claim extraction on a private 50-document sample; CPU specialists versus deterministic validation |
 | Queue | 13 to 14 Dec 2026 | [evoke-retrieval-model-queue-runtime-2026-12-14.md](evoke-retrieval-model-queue-runtime-2026-12-14.md) | Evoke CPU retrieval on a private corpus (7 arms, 402 queries), four local models on B8 agent honesty and B9 reduction, and Ollama 0.40.19 versus 0.40.22 |
+| Pilot | 15 Dec 2026 | [b8-b9-private-pilot-r1-r3-2026-12-15.md](b8-b9-private-pilot-r1-r3-2026-12-15.md) | B8-P agent honesty and B9-P exact-answer pilot on private data, rounds 1 to 3: tool failures, honesty after the tool fixes, B9-P size sweep, expanded B8-P set |
 | v3 | pending | [pending-v3-two-marker-set.md](pending-v3-two-marker-set.md) | Harder Checker set with two markers (**not built**) |
 | stress | pending | [pending-stress-test-31b.md](pending-stress-test-31b.md) | Gemma 4 31B under load, with a person present (**not run**) |

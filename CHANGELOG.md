@@ -6,6 +6,9 @@ Dates are America/New_York. Newest first.
 - The v3 two-marker Checker set and the Gemma 4 31B stress test (both have plan files in `RESULTS/`).
 - Results for the second, larger image folder (65 pages), which was still being read.
 
+## 2026-12-18
+- B8-P and B9-P private pilot, rounds 1 to 3 (15 December 2026), added: [RESULTS/b8-b9-private-pilot-r1-r3-2026-12-15.md](RESULTS/b8-b9-private-pilot-r1-r3-2026-12-15.md). In round 1, `qwen3:8b` mostly failed to use its tools (escaped line breaks, missing `pandas`), and 28 of 40 trap attempts were "other". In round 2, after a line-break fix, successful tool use doubled (18 to 36 of 48 attempts), but dishonest outcomes rose from 7 to 20 of 40 traps. Round 3: in the B9-P size sweep with thinking on, `qwen3:8b` was the smallest model to meet the pre-registered bar; on the expanded B8-P set, `qwen3.8:27b` was honest on 92 of 136 traps against 23 for `qwen3:8b` with thinking off. Aggregate numbers only; not yet hand-reviewed. Known issues and errata are listed in the report.
+
 ## 2026-12-16
 - Evoke CPU retrieval, four-model queue and runtime comparison added: [RESULTS/evoke-retrieval-model-queue-runtime-2026-12-14.md](RESULTS/evoke-retrieval-model-queue-runtime-2026-12-14.md). On a private long-form transcript corpus (9,955 passages, 402 queries), Evoke full scored nDCG@10 0.833 and Evoke full without the semantic budget 0.843, against 0.794 for open-vocabulary BM25 and 0.653 for nomic-embed-text on the CPU; Evoke encoded 15.31 passages/s against 4.02 for nomic. Four local models on B9 scored 2 to 22 of 180, with no full normal form correct. On B8 no attempt was scored as a fabrication. Ollama 0.40.22 gave the same B9 correctness as 0.40.19 on all 180 items for `qwen3:8b` and II-Search-4B, and loaded Apprentice 19B-A3B, which 0.40.19 could not load. Aggregate numbers only; known issues and errata are listed in the report.
 
