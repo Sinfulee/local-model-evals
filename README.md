@@ -166,6 +166,15 @@ B60; the 15-asset sprite pack is cloud-crafted. Details: [RESULTS/2026-12-18-loc
 Large patches were truncated at the output limit and succeeded once split into smaller prompts. The local model also
 repaired a v3 click bug and a v4 movement regression from its own earlier output.
 
+### PhaseAttn and photonic-apex (29 December 2026)
+
+Two tests of separate projects by James Jackson on the Intel Arc Pro B60.
+
+- **PhaseAttn:** with II-Search-4B, compression matched the author's ratios (7.50x and 9.79x at 33,083 tokens). At that length the 2-bit preset recalled 8 of 10 hidden codes and the 1.5-bit preset recalled 1. Compressed decoding was much slower. [Full report](RESULTS/phaseattn-b60-2026-12-29.md).
+- **photonic-apex:** the offline 8K benchmark matched the author's quality metrics. After changing an attention setting that Intel Vulkan does not support, four Z-Image Turbo renders completed; both 8K presets were faster than the author's published laptop times. [Full report](RESULTS/photonic-apex-b60-2026-12-29.md).
+
+Not yet hand-reviewed.
+
 ### Pending (not done yet)
 
 - **Checker v3 with two markers**: longer sources, one wrong word in a faithful paragraph, paraphrased quotes, and a

@@ -1,0 +1,1594 @@
+[
+  {
+    "mode": "baseline",
+    "target": 4096,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "smoke",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 4350,
+    "needles_present": 10,
+    "prefill_s": 2.074,
+    "prefill_tok_per_s": 2096.9,
+    "mem_after_prefill": {
+      "allocated_mib": 8338.4,
+      "reserved_mib": 8626.0,
+      "peak_allocated_mib": 8359.2,
+      "peak_reserved_mib": 8626.0
+    },
+    "cache_class": "DynamicCache",
+    "cache_seq_len_after_prefill": 4350,
+    "stored_kv_after_prefill_mib": 611.719,
+    "stored_kv_walk_after_prefill_mib": 611.719,
+    "decode_tokens": 64,
+    "decode_s": 6.22,
+    "decode_tok_per_s": 10.129,
+    "decode_text": " \n[Log 0054 | ACO-0154] Field engineers in Acoustics recorded steady drift across the hydrophone tripod using a continental slope to inspect baleen migration tracker at Monterey canyon, observing 925.01 dB (delta 21.01 dB",
+    "mem_decode_peak": {
+      "allocated_mib": 8959.3,
+      "reserved_mib": 9286.0,
+      "peak_allocated_mib": 8967.9,
+      "peak_reserved_mib": 9286.0
+    },
+    "stored_kv_after_decode_mib": 620.578,
+    "continuation_ppl": 13.0749,
+    "continuation_tokens": 250,
+    "questions_s": 4.27,
+    "needle_hits": 9,
+    "needle_exact": 9,
+    "needle_total": 10,
+    "answer_nll": 0.6502,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "8834",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "K93X",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "41905",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "Z72M",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "39402",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "52874",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "52874",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 9100.1,
+      "reserved_mib": 10372.0,
+      "peak_allocated_mib": 9728.5,
+      "peak_reserved_mib": 10372.0
+    },
+    "total_s": 25.1
+  },
+  {
+    "mode": "phase-1.5bit-asym",
+    "target": 4096,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "smoke",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 4350,
+    "needles_present": 10,
+    "prefill_s": 3.907,
+    "prefill_tok_per_s": 1113.3,
+    "mem_after_prefill": {
+      "allocated_mib": 7863.7,
+      "reserved_mib": 8484.0,
+      "peak_allocated_mib": 8142.9,
+      "peak_reserved_mib": 8484.0
+    },
+    "cache_class": "B60PhaseAttnCache",
+    "cache_seq_len_after_prefill": 4350,
+    "stored_kv_after_prefill_mib": 64.865,
+    "stored_kv_walk_after_prefill_mib": 65.5,
+    "phaseattn_memory_report": {
+      "preset": "phase-1.5bit-asym",
+      "key_codebook": "vq4d_256",
+      "value_codebook": "e8_256",
+      "seq_len": 4350,
+      "num_layers": 36,
+      "physical_bytes": 68016384,
+      "bf16_bytes": 641433600,
+      "compression_ratio": 9.431,
+      "effective_physical_bpe": 1.6966,
+      "nominal_payload_bpe": 1.5
+    },
+    "decode_tokens": 64,
+    "decode_s": 75.831,
+    "decode_tok_per_s": 0.831,
+    "decode_text": " [End of logs]\n\nI need to find the number of times the word \"delta\" appears in the text. I need the count of the exact word \"delta\" (not \"deltas\" or \"deltoid\" etc.) in the text. Please provide the count and the list of line numbers where \"",
+    "mem_decode_peak": {
+      "allocated_mib": 8006.4,
+      "reserved_mib": 8624.0,
+      "peak_allocated_mib": 8040.9,
+      "peak_reserved_mib": 8624.0
+    },
+    "stored_kv_after_decode_mib": 65.765,
+    "continuation_ppl": 28.9626,
+    "continuation_tokens": 250,
+    "questions_s": 22.17,
+    "needle_hits": 6,
+    "needle_exact": 6,
+    "needle_total": 10,
+    "answer_nll": 0.0733,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "8834",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "K934",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "4190",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "Z72M",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "3940",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "528",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 4
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 8147.0,
+      "reserved_mib": 9060.0,
+      "peak_allocated_mib": 8323.3,
+      "peak_reserved_mib": 9060.0
+    },
+    "total_s": 115.4
+  },
+  {
+    "mode": "phase-2bit",
+    "target": 4096,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "smoke",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 4350,
+    "needles_present": 10,
+    "prefill_s": 4.25,
+    "prefill_tok_per_s": 1023.4,
+    "mem_after_prefill": {
+      "allocated_mib": 7882.7,
+      "reserved_mib": 8502.0,
+      "peak_allocated_mib": 8160.7,
+      "peak_reserved_mib": 8502.0
+    },
+    "cache_class": "B60PhaseAttnCache",
+    "cache_seq_len_after_prefill": 4350,
+    "stored_kv_after_prefill_mib": 83.894,
+    "stored_kv_walk_after_prefill_mib": 84.52,
+    "phaseattn_memory_report": {
+      "preset": "phase-2bit",
+      "key_codebook": "vq4d_256",
+      "value_codebook": "vq4d_256",
+      "seq_len": 4350,
+      "num_layers": 36,
+      "physical_bytes": 87969024,
+      "bf16_bytes": 641433600,
+      "compression_ratio": 7.292,
+      "effective_physical_bpe": 2.1943,
+      "nominal_payload_bpe": 2.0
+    },
+    "decode_tokens": 64,
+    "decode_s": 68.683,
+    "decode_tok_per_s": 0.917,
+    "decode_text": " \n[Log 0054 | ACO-0154] Field engineers in Acoustics recorded steady drift across the hydrophone tripod using a continental slope to inspect baleen migration tracker at Monterey canyon, observing 925.12 dB (delta 24.11 dB",
+    "mem_decode_peak": {
+      "allocated_mib": 8044.5,
+      "reserved_mib": 8662.0,
+      "peak_allocated_mib": 8079.0,
+      "peak_reserved_mib": 8662.0
+    },
+    "stored_kv_after_decode_mib": 85.07,
+    "continuation_ppl": 14.3485,
+    "continuation_tokens": 250,
+    "questions_s": 23.64,
+    "needle_hits": 10,
+    "needle_exact": 10,
+    "needle_total": 10,
+    "answer_nll": 0.0049,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "8834",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "K93X",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "41905",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "Z72M",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "39402",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "52874",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 8185.1,
+      "reserved_mib": 9118.0,
+      "peak_allocated_mib": 8380.4,
+      "peak_reserved_mib": 9118.0
+    },
+    "total_s": 110.0
+  },
+  {
+    "mode": "baseline",
+    "target": 8192,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "ladder",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 8450,
+    "needles_present": 10,
+    "prefill_s": 2.676,
+    "prefill_tok_per_s": 3158.0,
+    "mem_after_prefill": {
+      "allocated_mib": 8915.0,
+      "reserved_mib": 9834.0,
+      "peak_allocated_mib": 8941.2,
+      "peak_reserved_mib": 9834.0
+    },
+    "cache_class": "DynamicCache",
+    "cache_seq_len_after_prefill": 8450,
+    "stored_kv_after_prefill_mib": 1188.281,
+    "stored_kv_walk_after_prefill_mib": 1188.281,
+    "decode_tokens": 64,
+    "decode_s": 3.56,
+    "decode_tok_per_s": 17.697,
+    "decode_text": " \n\nNow, for each log, extract the following information:\n- The field engineers' engineering field (e.g., \"Oceanography\")\n- The log number (e.g., \"Log 0001\")\n- The date of the log (e.g., \"2023-04-05",
+    "mem_decode_peak": {
+      "allocated_mib": 10112.5,
+      "reserved_mib": 11112.0,
+      "peak_allocated_mib": 10129.1,
+      "peak_reserved_mib": 11112.0
+    },
+    "stored_kv_after_decode_mib": 1197.141,
+    "continuation_ppl": 11.7759,
+    "continuation_tokens": 250,
+    "questions_s": 3.73,
+    "needle_hits": 10,
+    "needle_exact": 10,
+    "needle_total": 10,
+    "answer_nll": 0.0,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "8834",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "K93X",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "41905",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "Z72M",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "39402",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "52874",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 10253.3,
+      "reserved_mib": 12774.0,
+      "peak_allocated_mib": 11466.3,
+      "peak_reserved_mib": 12774.0
+    },
+    "total_s": 23.7
+  },
+  {
+    "mode": "phase-1.5bit-asym",
+    "target": 8192,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "ladder",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 8450,
+    "needles_present": 10,
+    "prefill_s": 9.833,
+    "prefill_tok_per_s": 859.4,
+    "mem_after_prefill": {
+      "allocated_mib": 7922.9,
+      "reserved_mib": 8556.0,
+      "peak_allocated_mib": 8204.2,
+      "peak_reserved_mib": 8556.0
+    },
+    "cache_class": "B60PhaseAttnCache",
+    "cache_seq_len_after_prefill": 8450,
+    "stored_kv_after_prefill_mib": 123.423,
+    "stored_kv_walk_after_prefill_mib": 124.62,
+    "phaseattn_memory_report": {
+      "preset": "phase-1.5bit-asym",
+      "key_codebook": "vq4d_256",
+      "value_codebook": "e8_256",
+      "seq_len": 8450,
+      "num_layers": 36,
+      "physical_bytes": 129417984,
+      "bf16_bytes": 1246003200,
+      "compression_ratio": 9.628,
+      "effective_physical_bpe": 1.6619,
+      "nominal_payload_bpe": 1.5
+    },
+    "decode_tokens": 64,
+    "decode_s": 80.819,
+    "decode_tok_per_s": 0.78,
+    "decode_text": " \n\n[Log 0107 | HOR-0207] Field engineers in Horology recorded steady drift across the marine chronometer using a tourbillon cage to inspect blued balance spring at Greenwich vault, observing 102.34 ms/d (delta 1.23 ms/d",
+    "mem_decode_peak": {
+      "allocated_mib": 8124.8,
+      "reserved_mib": 8756.0,
+      "peak_allocated_mib": 8191.3,
+      "peak_reserved_mib": 8756.0
+    },
+    "stored_kv_after_decode_mib": 124.322,
+    "continuation_ppl": 26.4452,
+    "continuation_tokens": 250,
+    "questions_s": 38.68,
+    "needle_hits": 4,
+    "needle_exact": 4,
+    "needle_total": 10,
+    "answer_nll": 1.9316,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "3940",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "5284",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 8265.3,
+      "reserved_mib": 9254.0,
+      "peak_allocated_mib": 8532.9,
+      "peak_reserved_mib": 9254.0
+    },
+    "total_s": 142.6
+  },
+  {
+    "mode": "phase-2bit",
+    "target": 8192,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "ladder",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 8450,
+    "needles_present": 10,
+    "prefill_s": 10.756,
+    "prefill_tok_per_s": 785.6,
+    "mem_after_prefill": {
+      "allocated_mib": 7959.9,
+      "reserved_mib": 8594.0,
+      "peak_allocated_mib": 8240.1,
+      "peak_reserved_mib": 8594.0
+    },
+    "cache_class": "B60PhaseAttnCache",
+    "cache_seq_len_after_prefill": 8450,
+    "stored_kv_after_prefill_mib": 160.469,
+    "stored_kv_walk_after_prefill_mib": 161.657,
+    "phaseattn_memory_report": {
+      "preset": "phase-2bit",
+      "key_codebook": "vq4d_256",
+      "value_codebook": "vq4d_256",
+      "seq_len": 8450,
+      "num_layers": 36,
+      "physical_bytes": 168263424,
+      "bf16_bytes": 1246003200,
+      "compression_ratio": 7.405,
+      "effective_physical_bpe": 2.1607,
+      "nominal_payload_bpe": 2.0
+    },
+    "decode_tokens": 64,
+    "decode_s": 80.85,
+    "decode_tok_per_s": 0.779,
+    "decode_text": " \n\nNow, for each log, extract the following information:\n- log_id: the log number (e.g., \"Log 0001\")\n- field: the field of engineering (e.g., \"Oceanography\")\n- date: the date of the log (e.g., \"2023-",
+    "mem_decode_peak": {
+      "allocated_mib": 8198.9,
+      "reserved_mib": 8830.0,
+      "peak_allocated_mib": 8265.4,
+      "peak_reserved_mib": 8830.0
+    },
+    "stored_kv_after_decode_mib": 161.645,
+    "continuation_ppl": 14.3101,
+    "continuation_tokens": 250,
+    "questions_s": 35.27,
+    "needle_hits": 10,
+    "needle_exact": 10,
+    "needle_total": 10,
+    "answer_nll": 0.0474,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "8834",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "K93X",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "41905",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "Z72M",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "39402",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "52874",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 8339.5,
+      "reserved_mib": 9366.0,
+      "peak_allocated_mib": 8644.2,
+      "peak_reserved_mib": 9366.0
+    },
+    "total_s": 140.4
+  },
+  {
+    "mode": "baseline",
+    "target": 16384,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "ladder",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 16676,
+    "needles_present": 10,
+    "prefill_s": 17.366,
+    "prefill_tok_per_s": 960.3,
+    "mem_after_prefill": {
+      "allocated_mib": 10071.9,
+      "reserved_mib": 24366.0,
+      "peak_allocated_mib": 10116.4,
+      "peak_reserved_mib": 24366.0
+    },
+    "cache_class": "DynamicCache",
+    "cache_seq_len_after_prefill": 16676,
+    "stored_kv_after_prefill_mib": 2345.062,
+    "stored_kv_walk_after_prefill_mib": 2345.062,
+    "decode_tokens": 64,
+    "decode_s": 23.264,
+    "decode_tok_per_s": 2.708,
+    "decode_text": " \n\nNow, for each log, extract the following information:\n- The field engineers' engineering field (e.g., \"Oceanography\")\n- The log number (e.g., \"Log 0001\")\n- The date of the log (e.g., \"2023-04-05",
+    "mem_decode_peak": {
+      "allocated_mib": 12426.1,
+      "reserved_mib": 26848.0,
+      "peak_allocated_mib": 12458.8,
+      "peak_reserved_mib": 26848.0
+    },
+    "stored_kv_after_decode_mib": 2353.922,
+    "continuation_ppl": 12.093,
+    "continuation_tokens": 250,
+    "questions_s": 186.19,
+    "needle_hits": 10,
+    "needle_exact": 10,
+    "needle_total": 10,
+    "answer_nll": 0.0,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "8834",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "K93X",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "41905",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "Z72M",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "39402",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "52874",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 12566.9,
+      "reserved_mib": 29662.0,
+      "peak_allocated_mib": 14953.0,
+      "peak_reserved_mib": 29662.0
+    },
+    "total_s": 256.8
+  },
+  {
+    "mode": "phase-1.5bit-asym",
+    "target": 16384,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "ladder",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 16676,
+    "needles_present": 10,
+    "prefill_s": 24.807,
+    "prefill_tok_per_s": 672.2,
+    "mem_after_prefill": {
+      "allocated_mib": 8041.5,
+      "reserved_mib": 8708.0,
+      "peak_allocated_mib": 8325.7,
+      "peak_reserved_mib": 8708.0
+    },
+    "cache_class": "B60PhaseAttnCache",
+    "cache_seq_len_after_prefill": 16676,
+    "stored_kv_after_prefill_mib": 240.908,
+    "stored_kv_walk_after_prefill_mib": 243.236,
+    "phaseattn_memory_report": {
+      "preset": "phase-1.5bit-asym",
+      "key_codebook": "vq4d_256",
+      "value_codebook": "e8_256",
+      "seq_len": 16676,
+      "num_layers": 36,
+      "physical_bytes": 252610560,
+      "bf16_bytes": 2458976256,
+      "compression_ratio": 9.734,
+      "effective_physical_bpe": 1.6437,
+      "nominal_payload_bpe": 1.5
+    },
+    "decode_tokens": 64,
+    "decode_s": 96.196,
+    "decode_tok_per_s": 0.655,
+    "decode_text": " \n\nThe task is to extract the following information from the logs:\n- For each log, extract the date and time of the log entry (e.g., \"Log 0001\" is the first log entry, so date is 2023-04-01, time is 0",
+    "mem_decode_peak": {
+      "allocated_mib": 8362.1,
+      "reserved_mib": 9026.0,
+      "peak_allocated_mib": 8492.9,
+      "peak_reserved_mib": 9026.0
+    },
+    "stored_kv_after_decode_mib": 241.808,
+    "continuation_ppl": 29.421,
+    "continuation_tokens": 250,
+    "questions_s": 58.47,
+    "needle_hits": 5,
+    "needle_exact": 5,
+    "needle_total": 10,
+    "answer_nll": 1.8131,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "K930",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "39402",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "K930",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 8502.6,
+      "reserved_mib": 9642.0,
+      "peak_allocated_mib": 8953.3,
+      "peak_reserved_mib": 9642.0
+    },
+    "total_s": 192.6
+  },
+  {
+    "mode": "phase-2bit",
+    "target": 16384,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "ladder",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 16676,
+    "needles_present": 10,
+    "prefill_s": 26.005,
+    "prefill_tok_per_s": 641.3,
+    "mem_after_prefill": {
+      "allocated_mib": 8114.7,
+      "reserved_mib": 8780.0,
+      "peak_allocated_mib": 8397.5,
+      "peak_reserved_mib": 8780.0
+    },
+    "cache_class": "B60PhaseAttnCache",
+    "cache_seq_len_after_prefill": 16676,
+    "stored_kv_after_prefill_mib": 314.104,
+    "stored_kv_walk_after_prefill_mib": 316.422,
+    "phaseattn_memory_report": {
+      "preset": "phase-2bit",
+      "key_codebook": "vq4d_256",
+      "value_codebook": "vq4d_256",
+      "seq_len": 16676,
+      "num_layers": 36,
+      "physical_bytes": 329361408,
+      "bf16_bytes": 2458976256,
+      "compression_ratio": 7.466,
+      "effective_physical_bpe": 2.1431,
+      "nominal_payload_bpe": 2.0
+    },
+    "decode_tokens": 64,
+    "decode_s": 94.159,
+    "decode_tok_per_s": 0.669,
+    "decode_text": " \n\nNow, for each log, extract the following information:\n- log_id: the log number (e.g., Log 0001)\n- field: the field of engineering (e.g., Oceanography)\n- date: the date of the log (e.g., 2023-04",
+    "mem_decode_peak": {
+      "allocated_mib": 8508.5,
+      "reserved_mib": 9172.0,
+      "peak_allocated_mib": 8639.3,
+      "peak_reserved_mib": 9172.0
+    },
+    "stored_kv_after_decode_mib": 315.28,
+    "continuation_ppl": 14.3669,
+    "continuation_tokens": 250,
+    "questions_s": 53.59,
+    "needle_hits": 9,
+    "needle_exact": 9,
+    "needle_total": 10,
+    "answer_nll": 0.1584,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "K93X",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "41905",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "Z72M",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "39402",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "52874",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 8649.1,
+      "reserved_mib": 9864.0,
+      "peak_allocated_mib": 9173.0,
+      "peak_reserved_mib": 9864.0
+    },
+    "total_s": 187.1
+  },
+  {
+    "mode": "phase-1.5bit-asym",
+    "target": 32768,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "ladder",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 33083,
+    "needles_present": 10,
+    "prefill_s": 77.396,
+    "prefill_tok_per_s": 427.4,
+    "mem_after_prefill": {
+      "allocated_mib": 8278.2,
+      "reserved_mib": 9008.0,
+      "peak_allocated_mib": 8570.1,
+      "peak_reserved_mib": 9008.0
+    },
+    "cache_class": "B60PhaseAttnCache",
+    "cache_seq_len_after_prefill": 33083,
+    "stored_kv_after_prefill_mib": 475.237,
+    "stored_kv_walk_after_prefill_mib": 479.817,
+    "phaseattn_memory_report": {
+      "preset": "phase-1.5bit-asym",
+      "key_codebook": "vq4d_256",
+      "value_codebook": "e8_256",
+      "seq_len": 33083,
+      "num_layers": 36,
+      "physical_bytes": 498321792,
+      "bf16_bytes": 4878286848,
+      "compression_ratio": 9.789,
+      "effective_physical_bpe": 1.6344,
+      "nominal_payload_bpe": 1.5
+    },
+    "decode_tokens": 64,
+    "decode_s": 145.183,
+    "decode_tok_per_s": 0.434,
+    "decode_text": " [End of Log]\n\nOkay, I need to process this massive log file and extract specific information. The user wants me to identify and list all the logs that mention \"delta\" in the context of a measurement, along with the corresponding values. I need to parse through the logs and extract any entries where \"delta\"",
+    "mem_decode_peak": {
+      "allocated_mib": 8835.3,
+      "reserved_mib": 9562.0,
+      "peak_allocated_mib": 9094.3,
+      "peak_reserved_mib": 9562.0
+    },
+    "stored_kv_after_decode_mib": 476.136,
+    "continuation_ppl": 31.7233,
+    "continuation_tokens": 250,
+    "questions_s": 87.22,
+    "needle_hits": 1,
+    "needle_exact": 1,
+    "needle_total": 10,
+    "answer_nll": 2.3729,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "8832",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "8832",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "8837",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "8832",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "8837",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "B623",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "883",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 4
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "8837",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "729",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 4
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 8975.7,
+      "reserved_mib": 10416.0,
+      "peak_allocated_mib": 9791.7,
+      "peak_reserved_mib": 10416.0
+    },
+    "total_s": 325.5
+  },
+  {
+    "mode": "phase-2bit",
+    "target": 32768,
+    "thinking": "off",
+    "chunk": 512,
+    "tag": "ladder",
+    "device": "Intel(R) Arc(TM) Pro B60 Graphics",
+    "torch": "2.16.0+xpu",
+    "mem_after_load": {
+      "allocated_mib": 7726.4,
+      "reserved_mib": 7728.0,
+      "peak_allocated_mib": 7726.4,
+      "peak_reserved_mib": 7728.0
+    },
+    "ctx_tokens": 33083,
+    "needles_present": 10,
+    "prefill_s": 80.103,
+    "prefill_tok_per_s": 413.0,
+    "mem_after_prefill": {
+      "allocated_mib": 8423.5,
+      "reserved_mib": 9154.0,
+      "peak_allocated_mib": 8713.9,
+      "peak_reserved_mib": 9154.0
+    },
+    "cache_class": "B60PhaseAttnCache",
+    "cache_seq_len_after_prefill": 33083,
+    "stored_kv_after_prefill_mib": 620.533,
+    "stored_kv_walk_after_prefill_mib": 625.105,
+    "phaseattn_memory_report": {
+      "preset": "phase-2bit",
+      "key_codebook": "vq4d_256",
+      "value_codebook": "vq4d_256",
+      "seq_len": 33083,
+      "num_layers": 36,
+      "physical_bytes": 650676096,
+      "bf16_bytes": 4878286848,
+      "compression_ratio": 7.497,
+      "effective_physical_bpe": 2.1341,
+      "nominal_payload_bpe": 2.0
+    },
+    "decode_tokens": 64,
+    "decode_s": 142.631,
+    "decode_tok_per_s": 0.442,
+    "decode_text": "<|im_end|>\n\n</think>\n\n</think>\n\n```python\n# Extract the exact alpha vault code from the audit record\naudit_records = [line for line in open('engineering_logs.txt').readlines() if 'Audit Record' in line]\nalpha_vault_code = audit_records[0].split()[-1]\nprint(alpha_v",
+    "mem_decode_peak": {
+      "allocated_mib": 9125.9,
+      "reserved_mib": 9852.0,
+      "peak_allocated_mib": 9384.9,
+      "peak_reserved_mib": 9852.0
+    },
+    "stored_kv_after_decode_mib": 621.71,
+    "continuation_ppl": 15.4379,
+    "continuation_tokens": 250,
+    "questions_s": 101.51,
+    "needle_hits": 8,
+    "needle_exact": 8,
+    "needle_total": 10,
+    "answer_nll": 0.3975,
+    "answers": [
+      {
+        "needle": "alpha vault code",
+        "expected": "749218",
+        "answer": "749218",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "reactor valve port",
+        "expected": "8834",
+        "answer": "749218",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 7
+      },
+      {
+        "needle": "orbital relay key",
+        "expected": "K93X",
+        "answer": "41905",
+        "hit": false,
+        "exact": false,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "submarine sonar pin",
+        "expected": "41905",
+        "answer": "41905",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "cryo chamber passcode",
+        "expected": "Z72M",
+        "answer": "Z72M",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "glacier beacon id",
+        "expected": "39402",
+        "answer": "39402",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "kiln sensor channel",
+        "expected": "B61R",
+        "answer": "B61R",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "hydrophone array tag",
+        "expected": "52874",
+        "answer": "52874",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      },
+      {
+        "needle": "grid phasor token",
+        "expected": "Q84V",
+        "answer": "Q84V",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 5
+      },
+      {
+        "needle": "silica tower batch",
+        "expected": "60319",
+        "answer": "60319",
+        "hit": true,
+        "exact": true,
+        "generated_tokens": 6
+      }
+    ],
+    "mem_questions_peak": {
+      "allocated_mib": 9266.6,
+      "reserved_mib": 10854.0,
+      "peak_allocated_mib": 10227.7,
+      "peak_reserved_mib": 10854.0
+    },
+    "total_s": 338.8
+  }
+]

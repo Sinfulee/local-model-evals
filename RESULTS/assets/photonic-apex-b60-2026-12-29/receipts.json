@@ -1,0 +1,1080 @@
+{
+  "bench_4k.json": {
+    "schema_version": "photonic_apex.bench_4k.v1",
+    "source_image": "assets\\showcase\\apex_02_dolomites_alpe_dawn_8k.webp",
+    "width": 3840,
+    "height": 2160,
+    "tile_size": 1024,
+    "overlap": 256,
+    "exposure_stress_offset": 0.14,
+    "sparse_salience": {
+      "selected_indices": [
+        1,
+        5,
+        6,
+        7,
+        11
+      ],
+      "tiles_total": 15,
+      "tiles_refined": 5,
+      "tiles_skipped_bokeh": 10,
+      "compute_saved_pct": 66.7,
+      "tile_scores": [
+        {
+          "index": 0,
+          "box": [
+            0,
+            0,
+            1024,
+            1024
+          ],
+          "edge_score": 0.05698,
+          "spectral_deficit": 1.1859,
+          "salience": 0.061832
+        },
+        {
+          "index": 1,
+          "box": [
+            768,
+            0,
+            1792,
+            1024
+          ],
+          "edge_score": 0.09432,
+          "spectral_deficit": 1.1307,
+          "salience": 0.105535
+        },
+        {
+          "index": 2,
+          "box": [
+            1536,
+            0,
+            2560,
+            1024
+          ],
+          "edge_score": 0.07763,
+          "spectral_deficit": 1.2643,
+          "salience": 0.093376
+        },
+        {
+          "index": 3,
+          "box": [
+            2304,
+            0,
+            3328,
+            1024
+          ],
+          "edge_score": 0.07819,
+          "spectral_deficit": 1.2562,
+          "salience": 0.090758
+        },
+        {
+          "index": 4,
+          "box": [
+            2816,
+            0,
+            3840,
+            1024
+          ],
+          "edge_score": 0.05974,
+          "spectral_deficit": 1.2936,
+          "salience": 0.067722
+        },
+        {
+          "index": 5,
+          "box": [
+            0,
+            768,
+            1024,
+            1792
+          ],
+          "edge_score": 0.09068,
+          "spectral_deficit": 1.332,
+          "salience": 0.107384
+        },
+        {
+          "index": 6,
+          "box": [
+            768,
+            768,
+            1792,
+            1792
+          ],
+          "edge_score": 0.09872,
+          "spectral_deficit": 1.2422,
+          "salience": 0.120925
+        },
+        {
+          "index": 7,
+          "box": [
+            1536,
+            768,
+            2560,
+            1792
+          ],
+          "edge_score": 0.09849,
+          "spectral_deficit": 1.3356,
+          "salience": 0.12935
+        },
+        {
+          "index": 8,
+          "box": [
+            2304,
+            768,
+            3328,
+            1792
+          ],
+          "edge_score": 0.08136,
+          "spectral_deficit": 1.3584,
+          "salience": 0.102098
+        },
+        {
+          "index": 9,
+          "box": [
+            2816,
+            768,
+            3840,
+            1792
+          ],
+          "edge_score": 0.06465,
+          "spectral_deficit": 1.2246,
+          "salience": 0.073342
+        },
+        {
+          "index": 10,
+          "box": [
+            0,
+            1136,
+            1024,
+            2160
+          ],
+          "edge_score": 0.09163,
+          "spectral_deficit": 1.2209,
+          "salience": 0.100877
+        },
+        {
+          "index": 11,
+          "box": [
+            768,
+            1136,
+            1792,
+            2160
+          ],
+          "edge_score": 0.0974,
+          "spectral_deficit": 1.1979,
+          "salience": 0.112093
+        },
+        {
+          "index": 12,
+          "box": [
+            1536,
+            1136,
+            2560,
+            2160
+          ],
+          "edge_score": 0.0891,
+          "spectral_deficit": 1.1412,
+          "salience": 0.101879
+        },
+        {
+          "index": 13,
+          "box": [
+            2304,
+            1136,
+            3328,
+            2160
+          ],
+          "edge_score": 0.07104,
+          "spectral_deficit": 1.2408,
+          "salience": 0.08195
+        },
+        {
+          "index": 14,
+          "box": [
+            2816,
+            1136,
+            3840,
+            2160
+          ],
+          "edge_score": 0.05414,
+          "spectral_deficit": 1.3096,
+          "salience": 0.061758
+        }
+      ],
+      "salience_ms": 71.9
+    },
+    "laplacian_bandpass": {
+      "seam_ratio": 1.317,
+      "seam_h1_energy": 0.0792,
+      "seamless_verified": true,
+      "tile_count": 5,
+      "fusion_mode": "laplacian_bandpass_v77",
+      "low_freq_drift": 0.00045,
+      "fusion_ms": 3361.7
+    },
+    "raw_hann_baseline": {
+      "tile_count": 5,
+      "seam_ratio": 2.374,
+      "seam_h1_energy": 0.3436,
+      "seamless_verified": false,
+      "low_freq_drift": 0.05025
+    },
+    "spa_v3_optics": {
+      "crop_shape": [
+        1024,
+        1024
+      ],
+      "spa_ms": 184.7,
+      "smooth_region_delta": 0.0,
+      "edge_contrast_ratio": 1.1273
+    },
+    "critic": {
+      "quality_score": 0.851,
+      "sharpness_score": null,
+      "aliasing_risk": null
+    },
+    "total_cpu_ms": 6092.7,
+    "timestamp_utc": "2026-12-29T22:49:19.192331+00:00",
+    "sha256": "e1bd3b5ce2f4a75ea3c98b4c2fab5a98b941eda3b0d873665f39f4c62e7a613b"
+  },
+  "bench_8k.json": {
+    "schema_version": "photonic_apex.bench_8k.v4_1",
+    "engine_paradigm": "dual_pythagorean_hyperbolic_gauge_v4_1",
+    "source_image": "assets\\showcase\\apex_02_dolomites_alpe_dawn_8k.webp",
+    "width": 7680,
+    "height": 4320,
+    "megapixels": 33.18,
+    "tile_size": 1024,
+    "overlap": 256,
+    "exposure_stress_offset": 0.14,
+    "spectral_energy_law": {
+      "beta_slope": 2.4704,
+      "mid_log_energy": 6.321,
+      "high_log_energy": 4.35,
+      "spectral_deficit_nats": -0.2617,
+      "recommended_riesz_strength": 0.259
+    },
+    "sparse_salience": {
+      "mode": "submodular_sat_gridfree_v3",
+      "windows": [
+        {
+          "rank": 1,
+          "index": 0,
+          "box": [
+            2112,
+            2592,
+            3136,
+            3616
+          ],
+          "marginal_energy_pct": 8.32,
+          "salience": 0.026893,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 2,
+          "index": 1,
+          "box": [
+            2752,
+            896,
+            3776,
+            1920
+          ],
+          "marginal_energy_pct": 6.88,
+          "salience": 0.022221,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 3,
+          "index": 2,
+          "box": [
+            4608,
+            1088,
+            5632,
+            2112
+          ],
+          "marginal_energy_pct": 6.25,
+          "salience": 0.020178,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 4,
+          "index": 3,
+          "box": [
+            992,
+            1088,
+            2016,
+            2112
+          ],
+          "marginal_energy_pct": 6.17,
+          "salience": 0.019933,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 5,
+          "index": 4,
+          "box": [
+            3136,
+            3296,
+            4160,
+            4320
+          ],
+          "marginal_energy_pct": 6.07,
+          "salience": 0.01962,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 6,
+          "index": 5,
+          "box": [
+            1088,
+            3296,
+            2112,
+            4320
+          ],
+          "marginal_energy_pct": 5.84,
+          "salience": 0.018853,
+          "in_parent_canopy": true
+        }
+      ],
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tile_scores": [
+        {
+          "rank": 1,
+          "index": 0,
+          "box": [
+            2112,
+            2592,
+            3136,
+            3616
+          ],
+          "marginal_energy_pct": 8.32,
+          "salience": 0.026893,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 2,
+          "index": 1,
+          "box": [
+            2752,
+            896,
+            3776,
+            1920
+          ],
+          "marginal_energy_pct": 6.88,
+          "salience": 0.022221,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 3,
+          "index": 2,
+          "box": [
+            4608,
+            1088,
+            5632,
+            2112
+          ],
+          "marginal_energy_pct": 6.25,
+          "salience": 0.020178,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 4,
+          "index": 3,
+          "box": [
+            992,
+            1088,
+            2016,
+            2112
+          ],
+          "marginal_energy_pct": 6.17,
+          "salience": 0.019933,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 5,
+          "index": 4,
+          "box": [
+            3136,
+            3296,
+            4160,
+            4320
+          ],
+          "marginal_energy_pct": 6.07,
+          "salience": 0.01962,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 6,
+          "index": 5,
+          "box": [
+            1088,
+            3296,
+            2112,
+            4320
+          ],
+          "marginal_energy_pct": 5.84,
+          "salience": 0.018853,
+          "in_parent_canopy": true
+        }
+      ],
+      "tiles_total": 60,
+      "tiles_refined": 6,
+      "tiles_skipped_bokeh": 54,
+      "compute_saved_pct": 90.0,
+      "canvas_area_refined_pct": 18.96,
+      "info_mass_captured_pct": 39.53,
+      "grid_baseline_mass_pct": 32.68,
+      "mass_gain_vs_grid_x": 1.21,
+      "wasted_bokeh_pct": 27.92,
+      "elapsed_ms": 122.14
+    },
+    "riesz_8k_extrapolation": {
+      "mode": "monogenic_sparse_y_8k_v3",
+      "width": 7680,
+      "height": 4320,
+      "megapixels": 33.18,
+      "strength": 0.259,
+      "wavelet_texture_strength": 0.14,
+      "block_px": 128,
+      "active_blocks": 1434,
+      "total_blocks": 2040,
+      "blocks_skipped_pct": 29.7,
+      "cpu_workers": 8,
+      "peak_strip_buffer_mb": 8.0,
+      "active_edge_pct": 20.46,
+      "elapsed_ms": 3726.0,
+      "edge_center_phase_shift_px": 0.0,
+      "edge_steepening_ratio": 1.1613,
+      "upper_octave_energy_gain_x": 2.433,
+      "smooth_bokeh_delta": 0.0,
+      "gibbs_overshoot": 0.0,
+      "phase_locked_verified": true
+    },
+    "hodge_helmholtz_fusion": {
+      "seam_ratio": 0.96,
+      "seam_h1_energy": 0.0,
+      "seamless_verified": true,
+      "seam_h1_raw": 0.0,
+      "seam_h1_base": 0.0,
+      "tile_count": 6,
+      "fusion_mode": "helmert_fiber_log_riemannian_hodge_v4_1",
+      "solver_backend": "scipy_pocketfft_dst1_helmert_fiber_pcg3",
+      "log_radiance_gauge": true,
+      "riemannian_edge_stopping": true,
+      "helmert_chromatic_fiber": true,
+      "adaptive_field": true,
+      "low_freq_drift": 0.000312,
+      "curl_2form_before": 0.00010182,
+      "curl_2form_after": 5.687e-10,
+      "curl_dissipated_pct": 99.9994,
+      "integrable_energy_retained_pct": 91.64,
+      "mean_face_conductance": 0.9425,
+      "active_bbox_mb": 242.42,
+      "elapsed_ms": 9835.0
+    },
+    "laplacian_bandpass": {
+      "seam_ratio": 0.96,
+      "seam_h1_energy": 0.0,
+      "seamless_verified": true,
+      "seam_h1_raw": 0.0,
+      "seam_h1_base": 0.0,
+      "tile_count": 6,
+      "fusion_mode": "helmert_fiber_log_riemannian_hodge_v4_1",
+      "solver_backend": "scipy_pocketfft_dst1_helmert_fiber_pcg3",
+      "log_radiance_gauge": true,
+      "riemannian_edge_stopping": true,
+      "helmert_chromatic_fiber": true,
+      "adaptive_field": true,
+      "low_freq_drift": 0.000312,
+      "curl_2form_before": 0.00010182,
+      "curl_2form_after": 5.687e-10,
+      "curl_dissipated_pct": 99.9994,
+      "integrable_energy_retained_pct": 91.64,
+      "mean_face_conductance": 0.9425,
+      "active_bbox_mb": 242.42,
+      "elapsed_ms": 9835.0
+    },
+    "log_riemannian_proof": {
+      "wb_stress_gain": [
+        1.28,
+        1.15,
+        0.9
+      ],
+      "linear_hodge_rmse": 0.01308,
+      "log_riemannian_rmse": 0.0046,
+      "wb_rmse_reduction_x": 2.85,
+      "silhouette_bleed_iso": 0.01799,
+      "silhouette_bleed_riemannian": 0.00023,
+      "silhouette_bleed_reduction_x": 76.94,
+      "mixed_chroma_err_v4": 0.01504,
+      "mixed_chroma_err_helmert": 0.00829,
+      "helmert_chroma_reduction_x": 1.81,
+      "curl_2form_after": 1.158e-09,
+      "curl_dissipated_pct": 99.9997
+    },
+    "h3_coherence_interferometer": {
+      "mode": "h3_coherence_interferometer_v4_1",
+      "applied": true,
+      "mean_msc_hi": 0.8797,
+      "s_focus": 0.625,
+      "dof_active_pct": 40.2,
+      "blocks_processed": 337,
+      "blocks_active": 374,
+      "blocks_total": 510,
+      "blocks_skipped_pct": 33.9,
+      "elapsed_ms": 2288.9
+    },
+    "so2_sheaf_transport": {
+      "mode": "h3_coherence_interferometer_v4_1",
+      "applied": true,
+      "mean_msc_hi": 0.8797,
+      "s_focus": 0.625,
+      "dof_active_pct": 40.2,
+      "blocks_processed": 337,
+      "blocks_active": 374,
+      "blocks_total": 510,
+      "blocks_skipped_pct": 33.9,
+      "elapsed_ms": 2288.9
+    },
+    "monge_w2_scattering": {
+      "mode": "bowtie_conditional_monge_w2_v4_1",
+      "reference_mode": "scene_6b_hotspots",
+      "strata": 4,
+      "blocks_active": 1431,
+      "blocks_total": 2040,
+      "blocks_skipped_pct": 29.9,
+      "kurtosis_before": 3.8,
+      "kurtosis_after": 3.65,
+      "w1_distance_before": 9.8e-05,
+      "w1_distance_after": 2e-06,
+      "w1_reduction_x": 50.98,
+      "elapsed_ms": 2019.3
+    },
+    "raw_hann_baseline": {
+      "low_freq_drift": 0.015526,
+      "drift_reduction_x": 49.8
+    },
+    "python_gpu_vram_mb": 0.0,
+    "total_cpu_ms": 23541.5,
+    "timestamp_utc": "2026-12-29T22:49:12.215491+00:00",
+    "sha256": "82c0110e896b068426553899e737ecac089cf42735ad5a8f9a1529dba84fbfb5"
+  },
+  "render-1k-receipt.json": {
+    "schema_version": "photonic_apex.render.v4_1",
+    "prompt": "Alpe di Siusi in the Italian Dolomites at first golden sunrise above silver valley mist",
+    "preset": "1k",
+    "route_profile": "turbo",
+    "pack_id": "z_image_turbo_hero",
+    "seed": 4202,
+    "optics_preset": "cinema_35mm",
+    "width": 1280,
+    "height": 720,
+    "elapsed_s": 30.8,
+    "canvasdrift": {},
+    "apex_8k": {},
+    "critic": {
+      "quality_score": 0.759,
+      "sharpness_score": 0.514,
+      "focal_sharpness": 0.691,
+      "sheaf_h1_vis": 0.2229,
+      "smell_verdict": "CRISP_COHERENT"
+    },
+    "output_sha256": "603c97baa812530818b2e202c34076c5fa49b7d7e202e31ddc8a0715992a97a2",
+    "timestamp_utc": "2026-12-29T23:16:12.150825+00:00",
+    "sha256": "40eb8270161bb914bd40fa516218c0e35425ba3eec9bcfdc5187fc59ce92261b"
+  },
+  "render-4k-receipt.json": {
+    "schema_version": "photonic_apex.render.v4_1",
+    "prompt": "Alpe di Siusi in the Italian Dolomites at first golden sunrise above silver valley mist",
+    "preset": "4k",
+    "route_profile": "apex_4k",
+    "pack_id": "z_image_turbo_hero",
+    "seed": 4202,
+    "optics_preset": "cinema_35mm",
+    "width": 3840,
+    "height": 2176,
+    "elapsed_s": 67.34,
+    "canvasdrift": {
+      "event": "canvasdrift_done",
+      "width": 3840,
+      "height": 2176,
+      "tile_size": 1024,
+      "overlap": 256,
+      "sparse_focal": true,
+      "tiles_total": 15,
+      "tiles_refined": 5,
+      "tiles_skipped_bokeh": 10,
+      "compute_saved_pct": 66.7,
+      "sampler_used": "res_2s",
+      "cache_mode_used": "none",
+      "neural_base_used": false,
+      "seam_audit": {
+        "seam_ratio": 1.283,
+        "seam_h1_energy": 0.0707,
+        "seamless_verified": true,
+        "tile_count": 5,
+        "fusion_mode": "laplacian_bandpass_v77",
+        "low_freq_drift": 0.00102
+      },
+      "elapsed_ms": 38222.6
+    },
+    "apex_8k": {},
+    "critic": {
+      "quality_score": 0.829,
+      "sharpness_score": 0.613,
+      "focal_sharpness": 0.742,
+      "sheaf_h1_vis": 0.2597,
+      "smell_verdict": "CRISP_COHERENT"
+    },
+    "output_sha256": "dd3b721189b90f0ddd7cf97feb55e80acceb98a4d5397d116e3bf1243b652438",
+    "timestamp_utc": "2026-12-29T23:18:16.184499+00:00",
+    "sha256": "2d21291f7475a9578ab30d65f1d332bc48a88989c0142ddc28fb0777f9b728b2"
+  },
+  "render-8k-receipt.json": {
+    "schema_version": "photonic_apex.render.v4_1",
+    "prompt": "Alpe di Siusi in the Italian Dolomites at first golden sunrise above silver valley mist",
+    "preset": "8k",
+    "route_profile": "apex_8k",
+    "pack_id": "z_image_turbo_hero",
+    "seed": 4202,
+    "optics_preset": "cinema_35mm",
+    "width": 7680,
+    "height": 4352,
+    "elapsed_s": 127.22,
+    "canvasdrift": {
+      "event": "canvasdrift_done",
+      "width": 3840,
+      "height": 2176,
+      "tile_size": 1024,
+      "overlap": 256,
+      "sparse_focal": true,
+      "tiles_total": 15,
+      "tiles_refined": 5,
+      "tiles_skipped_bokeh": 10,
+      "compute_saved_pct": 66.7,
+      "sampler_used": "res_2s",
+      "cache_mode_used": "none",
+      "neural_base_used": false,
+      "seam_audit": {
+        "seam_ratio": 1.283,
+        "seam_h1_energy": 0.0707,
+        "seamless_verified": true,
+        "tile_count": 5,
+        "fusion_mode": "laplacian_bandpass_v77",
+        "low_freq_drift": 0.00102
+      },
+      "elapsed_ms": 38275.5
+    },
+    "apex_8k": {
+      "event": "apex8k_done",
+      "engine_paradigm": "dual_pythagorean_hyperbolic_gauge_v4_1",
+      "foveation_mode": "submodular_sat_gridfree_v3",
+      "fusion_mode": "helmert_fiber_log_riemannian_hodge_v4_1",
+      "quad_atlas_mode": false,
+      "gpu_refinement_passes": 6,
+      "width": 7680,
+      "height": 4352,
+      "megapixels": 33.42,
+      "tile_size": 1024,
+      "overlap": 256,
+      "tiles_total": 60,
+      "tiles_refined": 6,
+      "tiles_skipped_bokeh": 54,
+      "tiles_pruned_by_parent_4k": 0,
+      "info_mass_captured_pct": 38.13,
+      "grid_baseline_mass_pct": 32.05,
+      "mass_gain_vs_grid_x": 1.19,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "compute_saved_pct": 90.0,
+      "strength_used": 0.14,
+      "steps_used": 3,
+      "sampler_used": "res_2s",
+      "spectral_energy_law": {
+        "beta_slope": 2.5268,
+        "mid_log_energy": 5.783,
+        "high_log_energy": 3.259,
+        "spectral_deficit_nats": 0.2412,
+        "recommended_riesz_strength": 0.261
+      },
+      "riesz_extrapolation": {
+        "mode": "monogenic_sparse_y_8k_v3",
+        "width": 7680,
+        "height": 4352,
+        "megapixels": 33.42,
+        "strength": 0.14,
+        "wavelet_texture_strength": 0.05,
+        "block_px": 128,
+        "active_blocks": 1169,
+        "total_blocks": 2040,
+        "blocks_skipped_pct": 42.7,
+        "cpu_workers": 8,
+        "peak_strip_buffer_mb": 8.0,
+        "active_edge_pct": 5.03,
+        "elapsed_ms": 2934.6
+      },
+      "seam_audit": {
+        "seam_ratio": 1.069,
+        "seam_h1_energy": 0.0034,
+        "seamless_verified": true,
+        "seam_h1_raw": 0.0174,
+        "seam_h1_base": 0.014,
+        "tile_count": 6,
+        "fusion_mode": "helmert_fiber_log_riemannian_hodge_v4_1",
+        "solver_backend": "scipy_pocketfft_dst1_helmert_fiber_pcg3",
+        "log_radiance_gauge": true,
+        "riemannian_edge_stopping": true,
+        "helmert_chromatic_fiber": true,
+        "adaptive_field": true,
+        "low_freq_drift": 0.00073,
+        "curl_2form_before": 0.00020665,
+        "curl_2form_after": 1.406e-09,
+        "curl_dissipated_pct": 99.9993,
+        "integrable_energy_retained_pct": 91.8,
+        "mean_face_conductance": 0.9774,
+        "active_bbox_mb": 329.92,
+        "elapsed_ms": 10805.3
+      },
+      "h3_coherence_interferometer": {
+        "mode": "h3_coherence_interferometer_v4_1",
+        "applied": true,
+        "mean_msc_hi": 0.0994,
+        "s_focus": 0.7502,
+        "dof_active_pct": 42.1,
+        "blocks_processed": 296,
+        "blocks_active": 326,
+        "blocks_total": 510,
+        "blocks_skipped_pct": 42.0,
+        "elapsed_ms": 2230.7
+      },
+      "so2_sheaf_transport": {
+        "mode": "h3_coherence_interferometer_v4_1",
+        "applied": true,
+        "mean_msc_hi": 0.0994,
+        "s_focus": 0.7502,
+        "dof_active_pct": 42.1,
+        "blocks_processed": 296,
+        "blocks_active": 326,
+        "blocks_total": 510,
+        "blocks_skipped_pct": 42.0,
+        "elapsed_ms": 2230.7
+      },
+      "monge_w2_scattering": {
+        "mode": "bowtie_conditional_monge_w2_v4_1",
+        "reference_mode": "scene_6b_hotspots",
+        "strata": 4,
+        "blocks_active": 1167,
+        "blocks_total": 2040,
+        "blocks_skipped_pct": 42.8,
+        "kurtosis_before": 1.65,
+        "kurtosis_after": 1.7,
+        "w1_distance_before": 0.000434,
+        "w1_distance_after": 3e-06,
+        "w1_reduction_x": 161.6,
+        "elapsed_ms": 930.0,
+        "applied": true
+      },
+      "tile_scores": [
+        {
+          "rank": 1,
+          "index": 0,
+          "box": [
+            4736,
+            1024,
+            5760,
+            2048
+          ],
+          "marginal_energy_pct": 6.98,
+          "salience": 0.007142,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 2,
+          "index": 1,
+          "box": [
+            3232,
+            1152,
+            4256,
+            2176
+          ],
+          "marginal_energy_pct": 6.79,
+          "salience": 0.006949,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 3,
+          "index": 2,
+          "box": [
+            1600,
+            1536,
+            2624,
+            2560
+          ],
+          "marginal_energy_pct": 6.8,
+          "salience": 0.006958,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 4,
+          "index": 3,
+          "box": [
+            5952,
+            1312,
+            6976,
+            2336
+          ],
+          "marginal_energy_pct": 5.91,
+          "salience": 0.00605,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 5,
+          "index": 4,
+          "box": [
+            416,
+            1504,
+            1440,
+            2528
+          ],
+          "marginal_energy_pct": 5.86,
+          "salience": 0.005998,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 6,
+          "index": 5,
+          "box": [
+            4480,
+            3296,
+            5504,
+            4320
+          ],
+          "marginal_energy_pct": 5.78,
+          "salience": 0.005908,
+          "in_parent_canopy": true
+        }
+      ],
+      "parent_4k_boxes": [],
+      "elapsed_ms": 60523.3,
+      "tile_pack_used": "z_image_turbo_hero",
+      "turbo_8k_mode": false
+    },
+    "critic": {
+      "quality_score": 0.916,
+      "sharpness_score": 0.806,
+      "focal_sharpness": 0.947,
+      "sheaf_h1_vis": 0.249,
+      "smell_verdict": "CRISP_COHERENT"
+    },
+    "output_sha256": "1ceb6419a54bf550ba924ab402dca5dde556383257a8eb5e28c63e9f7cbe6d4e",
+    "timestamp_utc": "2026-12-29T23:22:41.540172+00:00",
+    "sha256": "616057d642f0a284d6c7f0abaaf75df3acf1974ba517425af9c21debe6912972"
+  },
+  "render-atlas-8k-receipt.json": {
+    "schema_version": "photonic_apex.render.v4_1",
+    "prompt": "Alpe di Siusi in the Italian Dolomites at first golden sunrise above silver valley mist",
+    "preset": "atlas-8k",
+    "route_profile": "atlas_8k",
+    "pack_id": "z_image_turbo_hero",
+    "seed": 4202,
+    "optics_preset": "cinema_35mm",
+    "width": 7680,
+    "height": 4352,
+    "elapsed_s": 34.83,
+    "canvasdrift": {},
+    "apex_8k": {
+      "event": "apex8k_done",
+      "engine_paradigm": "dual_pythagorean_hyperbolic_gauge_v4_1",
+      "foveation_mode": "submodular_sat_gridfree_v3",
+      "fusion_mode": "helmert_fiber_log_riemannian_hodge_v4_1",
+      "quad_atlas_mode": true,
+      "gpu_refinement_passes": 1,
+      "width": 7680,
+      "height": 4352,
+      "megapixels": 33.42,
+      "tile_size": 480,
+      "overlap": 120,
+      "tiles_total": 252,
+      "tiles_refined": 4,
+      "tiles_skipped_bokeh": 248,
+      "tiles_pruned_by_parent_4k": 0,
+      "info_mass_captured_pct": 9.13,
+      "grid_baseline_mass_pct": 7.8,
+      "mass_gain_vs_grid_x": 1.171,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "compute_saved_pct": 98.4,
+      "strength_used": 0.15,
+      "steps_used": 3,
+      "sampler_used": "res_2s",
+      "spectral_energy_law": {
+        "beta_slope": 2.6086,
+        "mid_log_energy": 6.562,
+        "high_log_energy": 3.923,
+        "spectral_deficit_nats": 0.2836,
+        "recommended_riesz_strength": 0.264
+      },
+      "riesz_extrapolation": {
+        "mode": "monogenic_sparse_y_8k_v3",
+        "width": 7680,
+        "height": 4352,
+        "megapixels": 33.42,
+        "strength": 0.24,
+        "wavelet_texture_strength": 0.1,
+        "block_px": 128,
+        "active_blocks": 1261,
+        "total_blocks": 2040,
+        "blocks_skipped_pct": 38.2,
+        "cpu_workers": 8,
+        "peak_strip_buffer_mb": 8.0,
+        "active_edge_pct": 6.75,
+        "elapsed_ms": 3267.7
+      },
+      "seam_audit": {
+        "seam_ratio": 1.404,
+        "seam_h1_energy": 0.0015,
+        "seamless_verified": true,
+        "seam_h1_raw": 0.101,
+        "seam_h1_base": 0.0995,
+        "tile_count": 4,
+        "fusion_mode": "helmert_fiber_log_riemannian_hodge_v4_1",
+        "solver_backend": "scipy_pocketfft_dst1_helmert_fiber_pcg3",
+        "log_radiance_gauge": true,
+        "riemannian_edge_stopping": true,
+        "helmert_chromatic_fiber": true,
+        "adaptive_field": true,
+        "low_freq_drift": 0.000159,
+        "curl_2form_before": 0.00019702,
+        "curl_2form_after": 5.038e-10,
+        "curl_dissipated_pct": 99.9997,
+        "integrable_energy_retained_pct": 71.92,
+        "mean_face_conductance": 0.9738,
+        "active_bbox_mb": 186.24,
+        "elapsed_ms": 4177.9
+      },
+      "h3_coherence_interferometer": {
+        "mode": "h3_coherence_interferometer_v4_1",
+        "applied": true,
+        "mean_msc_hi": 0.1461,
+        "s_focus": 0.3576,
+        "dof_active_pct": 38.0,
+        "blocks_processed": 339,
+        "blocks_active": 342,
+        "blocks_total": 510,
+        "blocks_skipped_pct": 33.5,
+        "elapsed_ms": 1934.2
+      },
+      "so2_sheaf_transport": {
+        "mode": "h3_coherence_interferometer_v4_1",
+        "applied": true,
+        "mean_msc_hi": 0.1461,
+        "s_focus": 0.3576,
+        "dof_active_pct": 38.0,
+        "blocks_processed": 339,
+        "blocks_active": 342,
+        "blocks_total": 510,
+        "blocks_skipped_pct": 33.5,
+        "elapsed_ms": 1934.2
+      },
+      "monge_w2_scattering": {
+        "mode": "bowtie_conditional_monge_w2_v4_1",
+        "reference_mode": "scene_6b_hotspots",
+        "strata": 4,
+        "blocks_active": 1260,
+        "blocks_total": 2040,
+        "blocks_skipped_pct": 38.2,
+        "kurtosis_before": 2.56,
+        "kurtosis_after": 2.29,
+        "w1_distance_before": 0.000153,
+        "w1_distance_after": 5e-06,
+        "w1_reduction_x": 32.83,
+        "elapsed_ms": 771.4,
+        "applied": true
+      },
+      "tile_scores": [
+        {
+          "rank": 1,
+          "index": 0,
+          "box": [
+            1296,
+            1952,
+            1776,
+            2432
+          ],
+          "marginal_energy_pct": 2.46,
+          "salience": 0.012836,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 2,
+          "index": 1,
+          "box": [
+            2320,
+            3264,
+            2800,
+            3744
+          ],
+          "marginal_energy_pct": 2.4,
+          "salience": 0.0125,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 3,
+          "index": 2,
+          "box": [
+            1776,
+            1824,
+            2256,
+            2304
+          ],
+          "marginal_energy_pct": 2.13,
+          "salience": 0.011098,
+          "in_parent_canopy": true
+        },
+        {
+          "rank": 4,
+          "index": 3,
+          "box": [
+            6304,
+            1520,
+            6784,
+            2000
+          ],
+          "marginal_energy_pct": 2.14,
+          "salience": 0.011143,
+          "in_parent_canopy": true
+        }
+      ],
+      "parent_4k_boxes": [],
+      "elapsed_ms": 20284.3,
+      "tile_pack_used": "z_image_turbo_hero"
+    },
+    "critic": {
+      "quality_score": 0.929,
+      "sharpness_score": 0.844,
+      "focal_sharpness": 0.971,
+      "sheaf_h1_vis": 0.2217,
+      "smell_verdict": "CRISP_COHERENT"
+    },
+    "output_sha256": "88cb62507e61e6c1dd523142419f462b9f4a0e8d9d7f7e4b9a9134a95567dcf8",
+    "timestamp_utc": "2026-12-29T23:19:53.673378+00:00",
+    "sha256": "4b3ee95c03b809bff85e30f259c886ad127f547df18aac1dc37d11361d03fb47"
+  }
+}
