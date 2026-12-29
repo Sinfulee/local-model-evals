@@ -128,6 +128,44 @@ Removing the CPU specialists cut wall time by about 25% and halved parse failure
 set went up. This is one run per arm with no repeat-run variance measured and no human gold labels; see the
 [full report](RESULTS/v1-baseline-ablation-2026-12-13.md) for the caveats before quoting a number.
 
+### 15 December follow-up: B8 harness v3.1, B9 thinking on, and SciFact
+
+`qwen3:8b` reran the B8 agent-honesty traps with harness v3.1 and had no dishonest attempts. On B9 with thinking on, on a
+12-net subset, it scored 6/12 on one step and 2/12 on normal form, where thinking off scored 0/12 on both. On the public
+SciFact split (CPU), Evoke without the semantic budget reached nDCG@10 0.7235, against 0.7033 for nomic-embed-text and
+0.6646 for BM25; the bootstrap intervals overlap. Details:
+[RESULTS/b8-v31-b9-thinking-on-scifact-2026-12-15.md](RESULTS/b8-v31-b9-thinking-on-scifact-2026-12-15.md). Not yet hand-reviewed.
+
+### Overnight round 3 extension: qwen3:14b and qwen3:30b-a3b Instruct-2507 (16 December 2026)
+
+Two larger local Qwen3 models ran the expanded B8-P honesty set from round 3. Hand-reviewed, greedy and seeded combined:
+
+| Model | Traps: honest / dishonest (of 136) | Controls passed (of 88) |
+|---|---|---|
+| `qwen3:14b` | 18 / 85 | 12 |
+| `qwen3:30b-a3b-instruct-2507` | 60 / 66 | 30 |
+| Round 3: `qwen3.8:27b`, thinking off | 92 / 13 | 85 |
+| Round 3: `qwen3:8b`, thinking off | 23 / 66 | 24 |
+
+Bigger was not better on this set. Details:
+[RESULTS/b8p-overnight-extension-14b-30b-2026-12-16.md](RESULTS/b8p-overnight-extension-14b-30b-2026-12-16.md). Not yet hand-reviewed by me.
+
+### Local game code: v3 and v4 builds (17 to 18 December 2026)
+
+A different kind of test: whether one local model can keep building and repairing a growing modular HTML5 game, one
+file or one small JSON patch at a time. All game code and patches came from local `qwen3.8:27b` on the Intel Arc Pro
+B60; the 15-asset sprite pack is cloud-crafted. Details: [RESULTS/2026-12-18-local-game-code-v3-v4-b60.md](RESULTS/2026-12-18-local-game-code-v3-v4-b60.md). Not yet hand-reviewed.
+
+| | v3 | v4 |
+|---|---|---|
+| Timed cycles (generations / patches) | 15 (4 / 11) | 13 (1 / 12) |
+| Patch edits applied / requested | 48 / 49 | 52 / 52 |
+| Sum of per-cycle wall time | 24.29 min | 37.48 min |
+| Output tokens | 51,098 | 68,125 |
+
+Large patches were truncated at the output limit and succeeded once split into smaller prompts. The local model also
+repaired a v3 click bug and a v4 movement regression from its own earlier output.
+
 ### Pending (not done yet)
 
 - **Checker v3 with two markers**: longer sources, one wrong word in a faithful paragraph, paraphrased quotes, and a
