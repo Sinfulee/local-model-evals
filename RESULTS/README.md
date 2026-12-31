@@ -21,5 +21,6 @@ logs, the file says "not recorded".
 | Game code | 17 to 18 Dec 2026 | [2026-12-18-local-game-code-v3-v4-b60.md](2026-12-18-local-game-code-v3-v4-b60.md) | Local `qwen3.8:27b` building and repairing a modular HTML5 game (v3 and v4 builds) by whole-file generation and JSON patches; truncation failures, a click bug and a regression, and local recovery |
 | PhaseAttn | 29 Dec 2026 | [phaseattn-b60-2026-12-29.md](phaseattn-b60-2026-12-29.md) | PhaseAttn KV-cache compression with II-Search-4B on the Intel Arc Pro B60, 4,350 to 33,083 tokens; compression, recall, speed and one system crash |
 | photonic-apex | 29 Dec 2026 | [photonic-apex-b60-2026-12-29.md](photonic-apex-b60-2026-12-29.md) | photonic-apex 4.1 with Z-Image Turbo on the Intel Arc Pro B60; offline benchmarks and 1K, 4K and 8K renders |
+| Spool swarms | 30 Dec 2026 | [spool-intel-arc-b60/](../spool-intel-arc-b60/README.md) | Spool agent swarms on the Intel Arc Pro B60 with llama.cpp SYCL; capacity, accuracy and DeepSeek cost comparison |
 | v3 | pending | [pending-v3-two-marker-set.md](pending-v3-two-marker-set.md) | Harder Checker set with two markers (**not built**) |
 | stress | pending | [pending-stress-test-31b.md](pending-stress-test-31b.md) | Gemma 4 31B under load, with a person present (**not run**) |

@@ -6,6 +6,9 @@ Dates are America/New_York. Newest first.
 - The v3 two-marker Checker set and the Gemma 4 31B stress test (both have plan files in `RESULTS/`).
 - Results for the second, larger image folder (65 pages), which was still being read.
 
+## 2026-12-30
+- Spool report added: [spool-intel-arc-b60/](spool-intel-arc-b60/README.md). Capacity and accuracy of local agent swarms on the Intel Arc Pro B60, with a DeepSeek cost comparison.
+
 ## 2026-12-29
 - PhaseAttn report added: [RESULTS/phaseattn-b60-2026-12-29.md](RESULTS/phaseattn-b60-2026-12-29.md). Compression matched the author's ratios; recall on II-Search-4B was lower than his results on Qwen2.5-7B-Instruct, and decoding was slower than the uncompressed baseline. Not yet hand-reviewed.
 - photonic-apex report added: [RESULTS/photonic-apex-b60-2026-12-29.md](RESULTS/photonic-apex-b60-2026-12-29.md). Offline benchmark matched the author's metrics; four renders from 1K to 8K completed after a local attention-setting change for Intel Vulkan. Not yet hand-reviewed.

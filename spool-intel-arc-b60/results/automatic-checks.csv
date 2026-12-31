@@ -1,0 +1,10 @@
+configuration,format_violations_calls_pct,answer_outside_allowed_set_messages_pct,off_topic_text_messages_pct,contradicts_given_facts_messages_pct,final_answers_agreeing_with_earlier_wrong_post_pct,final_answers_following_a_wrong_majority_pct,switched_to_a_wrong_majority_pct
+Solo,0.0,22.8,0.0,0.0,0.0,0.0,0.0
+Peer 2,0.3,32.0,0.0,0.0,8.4,6.2,0.0
+Peer 4,0.0,28.8,0.0,0.0,10.8,3.1,0.0
+Peer 8,0.1,28.1,0.0,0.0,14.3,3.5,0.1
+Peer 16,0.0,30.0,0.0,0.0,17.4,3.4,0.7
+Peer 32,0.0,29.1,0.0,0.1,17.9,2.5,0.4
+Peer 64,0.0,29.1,0.0,0.1,21.3,2.7,0.4
+Peer 128,0.1,28.8,0.0,0.1,20.4,0.8,0.1
+Debate 8,0.0,26.5,0.0,0.0,16.0,3.1,0.0

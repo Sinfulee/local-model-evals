@@ -1,0 +1,4 @@
+protocol,backend,result,agents,calls_s,p95_latency_ms,answer_summary
+peer to peer,SYCL,Completed,16,3.62,2965,Verified log; mean YES 73.94%
+hierarchical,SYCL,Completed,11,1.24,4209,Verified log; mean YES 98.00%
+debate,SYCL,Completed,8,2.07,4223,Verified log; mean YES 65.25%

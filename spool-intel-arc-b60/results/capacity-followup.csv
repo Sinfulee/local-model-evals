@@ -1,0 +1,7 @@
+test,servers_x_slots,agents,finished_within_6_min,passed_6_min,finished_within_12_min,passed_12_min,cycle_time_s,calls_s,p95_call_s
+a-1server,1 x 32,450,450,yes,450,yes,294,3.07,54.0
+a-1server,1 x 32,520,520,yes,520,yes,338,3.09,53.3
+a-1server,1 x 32,560,542,no,560,yes,361,3.1,53.4
+b-2servers,2 x 32,600,526,no,600,yes,377,3.19,60.0
+b-3servers,3 x 32,900,316,no,900,yes,584,3.09,92.4
+b-3servers,3 x 32,1200,180,no,1012,no,720,3.08,95.6

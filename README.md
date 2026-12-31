@@ -25,6 +25,7 @@ private (see below), the sets are small, and one marker (an AI partner) labeled 
 | [RESULTS/](RESULTS/README.md) | One file per round, with tables |
 | [SCRIPTS/](SCRIPTS/README.md) | The runners, scorers and checks, standard-library Python plus one PowerShell guard |
 | [SCHEMA/](SCHEMA/README.md) | Test item formats with synthetic, clearly marked examples |
+| [spool-intel-arc-b60/](spool-intel-arc-b60/README.md) | Spool agent swarms on one Intel Arc Pro B60: report, result tables and scripts |
 | [CHANGELOG.md](CHANGELOG.md) | What changed and when, including corrections |
 | [CREDITS.md](CREDITS.md) | Who designed, directed, wrote and ran what |
 | [LICENSE](LICENSE), [LICENSE-DOCS.txt](LICENSE-DOCS.txt) | MIT for code in `SCRIPTS/`; CC BY 4.0 for the documents |
@@ -172,6 +173,10 @@ Two tests of separate projects by James Jackson on the Intel Arc Pro B60.
 
 - **PhaseAttn:** with II-Search-4B, compression matched the author's ratios (7.50x and 9.79x at 33,083 tokens). At that length the 2-bit preset recalled 8 of 10 hidden codes and the 1.5-bit preset recalled 1. Compressed decoding was much slower. [Full report](RESULTS/phaseattn-b60-2026-12-29.md).
 - **photonic-apex:** the offline 8K benchmark matched the author's quality metrics. After changing an attention setting that Intel Vulkan does not support, four Z-Image Turbo renders completed; both 8K presets were faster than the author's published laptop times. [Full report](RESULTS/photonic-apex-b60-2026-12-29.md).
+
+### Spool agent swarms (30 December 2026)
+
+Spool ran with llama.cpp SYCL on the same B60. One Qwen3.5-2B agent answered 64.4% of short known-answer trials correctly, eight agents answered 87.8%, and DeepSeek V4.1 Flash alone through OpenRouter answered 100%. One GPU started a capacity test with 1,200 agents, of which 1,012 finished within twelve minutes. The questions were too easy to show a swarm's real value. [Full report](spool-intel-arc-b60/README.md).
 
 Not yet hand-reviewed.
 
